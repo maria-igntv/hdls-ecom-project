@@ -1,0 +1,148 @@
+{
+  "project": "hdls-stage5-verify",
+  "run": "stage5-soak-640-9da7e87f",
+  "configured_duration_seconds": 3600,
+  "actual_test_seconds": 11525.1926255,
+  "wall_clock_suspension_detected": true,
+  "business_resource_samples": 493,
+  "manual_samples_in_arrival_window": 498,
+  "sampled_max_stack_memory_bytes_excluding_generator": 5019103395.839999,
+  "sampled_max_stack_memory_bytes_including_generator": 6368836714.496,
+  "containers": {
+    "alertmanager": {
+      "sampled_max_memory_bytes": 37958451.2,
+      "sampled_max_cpu_percent": 2.91,
+      "memory_limit_bytes": 67108864.0,
+      "samples": 991
+    },
+    "blackbox": {
+      "sampled_max_memory_bytes": 41230008.32,
+      "sampled_max_cpu_percent": 13.16,
+      "memory_limit_bytes": 67108864.0,
+      "samples": 991
+    },
+    "commerce-1": {
+      "sampled_max_memory_bytes": 495032729.6,
+      "sampled_max_cpu_percent": 192.26,
+      "memory_limit_bytes": 671088640.0,
+      "samples": 991
+    },
+    "commerce-2": {
+      "sampled_max_memory_bytes": 479408947.2,
+      "sampled_max_cpu_percent": 180.15,
+      "memory_limit_bytes": 671088640.0,
+      "samples": 991
+    },
+    "garage": {
+      "sampled_max_memory_bytes": 25910312.96,
+      "sampled_max_cpu_percent": 7.03,
+      "memory_limit_bytes": 268435456.0,
+      "samples": 991
+    },
+    "grafana": {
+      "sampled_max_memory_bytes": 222402969.6,
+      "sampled_max_cpu_percent": 5.86,
+      "memory_limit_bytes": 402653184.0,
+      "samples": 991
+    },
+    "haproxy": {
+      "sampled_max_memory_bytes": 28720496.64,
+      "sampled_max_cpu_percent": 46.02,
+      "memory_limit_bytes": 134217728.0,
+      "samples": 991
+    },
+    "media": {
+      "sampled_max_memory_bytes": 16043212.8,
+      "sampled_max_cpu_percent": 36.89,
+      "memory_limit_bytes": 67108864.0,
+      "samples": 991
+    },
+    "opensearch": {
+      "sampled_max_memory_bytes": 1020579020.8,
+      "sampled_max_cpu_percent": 140.86,
+      "memory_limit_bytes": 1342177280.0,
+      "samples": 991
+    },
+    "os-exporter": {
+      "sampled_max_memory_bytes": 13579059.2,
+      "sampled_max_cpu_percent": 12.66,
+      "memory_limit_bytes": 33554432.0,
+      "samples": 991
+    },
+    "pg-exporter": {
+      "sampled_max_memory_bytes": 23519559.68,
+      "sampled_max_cpu_percent": 5.27,
+      "memory_limit_bytes": 67108864.0,
+      "samples": 991
+    },
+    "postgres": {
+      "sampled_max_memory_bytes": 300417024.0,
+      "sampled_max_cpu_percent": 206.01,
+      "memory_limit_bytes": 805306368.0,
+      "samples": 991
+    },
+    "prometheus": {
+      "sampled_max_memory_bytes": 194405990.4,
+      "sampled_max_cpu_percent": 14.52,
+      "memory_limit_bytes": 536870912.0,
+      "samples": 991
+    },
+    "provider": {
+      "sampled_max_memory_bytes": 320759398.4,
+      "sampled_max_cpu_percent": 34.21,
+      "memory_limit_bytes": 536870912.0,
+      "samples": 991
+    },
+    "rabbitmq": {
+      "sampled_max_memory_bytes": 114714214.4,
+      "sampled_max_cpu_percent": 50.19,
+      "memory_limit_bytes": 536870912.0,
+      "samples": 991
+    },
+    "redis": {
+      "sampled_max_memory_bytes": 59003371.52,
+      "sampled_max_cpu_percent": 11.86,
+      "memory_limit_bytes": 134217728.0,
+      "samples": 991
+    },
+    "redis-exporter": {
+      "sampled_max_memory_bytes": 22261268.48,
+      "sampled_max_cpu_percent": 2.5,
+      "memory_limit_bytes": 33554432.0,
+      "samples": 991
+    },
+    "search": {
+      "sampled_max_memory_bytes": 372559052.8,
+      "sampled_max_cpu_percent": 121.03,
+      "memory_limit_bytes": 536870912.0,
+      "samples": 991
+    },
+    "tempo": {
+      "sampled_max_memory_bytes": 743545241.6,
+      "sampled_max_cpu_percent": 52.43,
+      "memory_limit_bytes": 805306368.0,
+      "samples": 991
+    },
+    "worker-1": {
+      "sampled_max_memory_bytes": 461897728.0,
+      "sampled_max_cpu_percent": 59.9,
+      "memory_limit_bytes": 671088640.0,
+      "samples": 991
+    },
+    "worker-2": {
+      "sampled_max_memory_bytes": 438095052.8,
+      "sampled_max_cpu_percent": 45.44,
+      "memory_limit_bytes": 671088640.0,
+      "samples": 991
+    },
+    "k6": {
+      "sampled_max_memory_bytes": 1596654092.288,
+      "sampled_max_cpu_percent": 434.91,
+      "memory_limit_bytes": 2147483648.0,
+      "samples": 496
+    }
+  },
+  "interpretation": "Sampled Docker working set and CPU; maxima are not necessarily simultaneous; no claim about cloud disk/network or unsampled short peaks. Generator only covered if optional manual snapshots exist. Generator cgroup memory.current includes cache and is reported separately from Docker working set; separately sampled maxima are not added together.",
+  "generator_cgroup_memory_sampled_max_bytes": 1599868928,
+  "generator_cgroup_interval_cpu_sampled_max_percent": 134.73309986663648
+}

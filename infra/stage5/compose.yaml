@@ -369,6 +369,7 @@
       }
     },
     "k6": {
+      "user": "0:0",
       "volumes": [
         "../../scripts/load_stage5.js:/scripts/load.js:ro"
       ],
@@ -380,11 +381,14 @@
         }
       },
       "environment": {
-        "GOMEMLIMIT": "1536MiB",
+        "GOMEMLIMIT": "${K6_GOMEMLIMIT:-3GiB}",
+        "GOMAXPROCS": "${K6_GOMAXPROCS:-2}",
+        "GODEBUG": "${K6_GODEBUG:-gctrace=1}",
         "METRIC_WINDOWS": "${METRIC_WINDOWS:-0}",
-        "VU_PREALLOC_SECONDS": "${VU_PREALLOC_SECONDS:-0.2}"
+        "VU_PREALLOC_SECONDS": "${VU_PREALLOC_SECONDS:-1}",
+        "MEDIA_PREALLOC_SECONDS": "${MEDIA_PREALLOC_SECONDS:-1}"
       },
-      "mem_limit": "2g"
+      "mem_limit": "4g"
     },
     "migrate": {
       "image": "hdls-commerce:stage5",

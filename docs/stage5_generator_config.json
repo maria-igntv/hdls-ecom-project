@@ -1,107 +1,114 @@
 {
   "kind": "k6 inspect only; no load functions executed",
-  "configured_primary_rps": 640.0166666666667,
-  "preallocated_vus": 219,
-  "previous_preallocated_vus": 718,
-  "max_vus": 1445,
+  "configured_primary_rps": 640.0166666666665,
+  "preallocated_vus": 859,
+  "previous_preallocated_vus": 219,
+  "max_vus": 17190,
+  "previous_max_vus": 1445,
+  "max_vus_basis": "25s for HTTP timeout 20s plus headroom; 85/65/75s for checkout/payment/webhook support chains; 6s for media",
   "scenarios": {
     "card": {
       "rate": 19635,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 66,
-      "maxVUs": 655
+      "preAllocatedVUs": 328,
+      "maxVUs": 8182
     },
     "cartRead": {
       "rate": 1964,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 8,
-      "maxVUs": 66
+      "preAllocatedVUs": 33,
+      "maxVUs": 819
     },
     "cartWrite": {
       "rate": 842,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 8,
-      "maxVUs": 29
+      "preAllocatedVUs": 15,
+      "maxVUs": 351
     },
     "catalogUpdate": {
       "rate": 35,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 20
     },
     "category": {
       "rate": 8415,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 29,
-      "maxVUs": 281
+      "preAllocatedVUs": 141,
+      "maxVUs": 3507
     },
     "checkout": {
       "rate": 71,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 101
     },
     "detail": {
       "rate": 224,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 94
     },
     "history": {
       "rate": 56,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 24
     },
     "imageUpload": {
       "rate": 1,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 20
     },
     "media": {
       "rate": 161,
       "timeUnit": "1s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 20,
-      "maxVUs": 100
+      "preAllocatedVUs": 161,
+      "maxVUs": 966
     },
     "payment": {
       "rate": 63,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 69
     },
     "search": {
       "rate": 7013,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
-      "preAllocatedVUs": 24,
-      "maxVUs": 234
+      "preAllocatedVUs": 117,
+      "maxVUs": 2923
     },
     "stockUpdate": {
       "rate": 7,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 20
     },
     "webhook": {
       "rate": 75,
       "timeUnit": "1m0s",
       "duration": "1h0m0s",
       "preAllocatedVUs": 8,
-      "maxVUs": 10
+      "maxVUs": 94
     }
-  }
+  },
+  "preallocation_seconds": 1,
+  "media_preallocation_seconds": 1,
+  "memory_limit": "4 GiB",
+  "go_memory_limit": "3 GiB",
+  "client_metrics_mode": "bounded"
 }

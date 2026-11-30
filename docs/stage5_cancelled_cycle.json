@@ -1,0 +1,13 @@
+{
+  "reason": "User cancelled the hourly cycle",
+  "phase": "warmup",
+  "hour_started": false,
+  "final_smoke_started": false,
+  "load_containers_remaining": 0,
+  "raw_summary": "artifacts/stage5/load/stage5-warmup-35c4d191-k6.json",
+  "warmup_actual_test_seconds": 126.175811751,
+  "warmup_run": "stage5-warmup-35c4d191",
+  "invariant_violations": 0,
+  "scrape_targets": 17,
+  "targets_down": []
+}

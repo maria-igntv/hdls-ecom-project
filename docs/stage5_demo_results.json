@@ -1,0 +1,55 @@
+{
+  "project": "hdls-stage5-vm",
+  "scope": "one functional purchase; no load or fault injection",
+  "buyer": 997,
+  "product": 99989,
+  "checks": {
+    "readiness_and_17_targets": true,
+    "search_and_card": {
+      "id": 99989,
+      "name": "Product 99989",
+      "priceMinor": 10008900
+    },
+    "cart_does_not_reserve": {
+      "quantity": 1,
+      "totalMinor": 10008900
+    },
+    "checkout_replay": {
+      "orderId": "9adcc027-50ae-4066-bb5b-1ef0b32cb4f0",
+      "same_response": true,
+      "orders_created": 1,
+      "units_reserved": 1
+    },
+    "payment_and_webhook_replay": {
+      "paymentId": "defc8df3-da8c-4aa3-bd08-4116b461cc69",
+      "state": "PAID:SUCCEEDED",
+      "provider_payments": 1,
+      "units_sold": 1,
+      "duplicate_webhooks": 2
+    },
+    "history_and_ownership": true,
+    "async_trace": {
+      "trace_id": "5e21255de2ec4753ba151d4015935ad0",
+      "consumer": "consume.notifications",
+      "tempo_path": "/api/traces/5e21255de2ec4753ba151d4015935ad0"
+    },
+    "ecs_log_sample": {
+      "format": "ECS",
+      "scope": "process log sample; not a per-request audit log"
+    },
+    "invariants_and_queues": {
+      "invariant_violations": 0,
+      "unpublished_outbox": 0,
+      "dlq_messages": 0
+    },
+    "retained_pitr_evidence": {
+      "scope": "saved earlier drill; no restore executed by this demo",
+      "project": "hdls-stage5-verify",
+      "images_restored": 2,
+      "objects_sha256_match": true,
+      "restore_to_api_seconds": 17.56
+    }
+  },
+  "passed": true,
+  "elapsed_seconds": 4.816
+}

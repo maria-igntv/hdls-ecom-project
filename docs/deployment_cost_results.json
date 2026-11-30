@@ -1,0 +1,264 @@
+{
+  "garage": {
+    "managed_media": false,
+    "days": 30,
+    "hours": 720,
+    "vm_groups": [
+      {
+        "role": "Stateless, LB, workers, monitoring, quorum agents",
+        "count": 3,
+        "vcpu": 16,
+        "ram_gib": 32,
+        "ssd_gib": 160,
+        "cpu_rub": 42854.4,
+        "ram_rub": 22809.600000000002,
+        "disk_rub": 6877.4400000000005,
+        "total_rub": 72541.44
+      },
+      {
+        "role": "PostgreSQL",
+        "count": 3,
+        "vcpu": 8,
+        "ram_gib": 32,
+        "ssd_gib": 528,
+        "cpu_rub": 21427.2,
+        "ram_rub": 22809.600000000002,
+        "disk_rub": 22695.552,
+        "total_rub": 66932.352
+      },
+      {
+        "role": "Redis",
+        "count": 2,
+        "vcpu": 2,
+        "ram_gib": 2,
+        "ssd_gib": 16,
+        "cpu_rub": 3571.2,
+        "ram_rub": 950.4000000000001,
+        "disk_rub": 458.49600000000004,
+        "total_rub": 4980.0960000000005
+      },
+      {
+        "role": "OpenSearch",
+        "count": 3,
+        "vcpu": 4,
+        "ram_gib": 8,
+        "ssd_gib": 66,
+        "cpu_rub": 10713.6,
+        "ram_rub": 5702.400000000001,
+        "disk_rub": 2836.944,
+        "total_rub": 19252.944
+      },
+      {
+        "role": "RabbitMQ",
+        "count": 3,
+        "vcpu": 2,
+        "ram_gib": 2,
+        "ssd_gib": 36,
+        "cpu_rub": 5356.8,
+        "ram_rub": 1425.6000000000001,
+        "disk_rub": 1547.424,
+        "total_rub": 8329.824
+      },
+      {
+        "role": "Garage",
+        "count": 3,
+        "vcpu": 2,
+        "ram_gib": 2,
+        "ssd_gib": 528,
+        "cpu_rub": 5356.8,
+        "ram_rub": 1425.6000000000001,
+        "disk_rub": 22695.552,
+        "total_rub": 29477.952
+      }
+    ],
+    "vm_count": 17,
+    "lines_rub": {
+      "VM CPU": 89280.0,
+      "VM RAM": 55123.200000000004,
+      "SSD with replicas and boot disks": 57111.408,
+      "Object storage for telemetry and optional media": 43.221025324501106,
+      "Object GET/PUT": 165.068,
+      "CDN delivery and requests": 47570.66209163666,
+      "NLB and processed API traffic": 774.2046497739851,
+      "Public IP and NAT fixed charge": 474.336,
+      "Internet API and backup export": 4590.463044521212,
+      "Independent backup storage and request reserve (assumed)": 3278.111788034439
+    },
+    "subtotal_rub": 258410.6745992908,
+    "contingency_rub": 51682.13491985816,
+    "budget_rub": 310092.80951914896,
+    "monthly_api_egress_gib": 1480.6459285318851,
+    "monthly_cdn_gib": 38154.423236846924,
+    "monthly_cdn_requests": 836400000.0,
+    "monthly_origin_gets": 0,
+    "backup_gib": 463.0186313390732,
+    "backup_export_gib": 1852.0745253562927,
+    "media_gib": 214.57672119140625,
+    "telemetry_gib": 19.190667224116627
+  },
+  "managed_s3": {
+    "managed_media": true,
+    "days": 30,
+    "hours": 720,
+    "vm_groups": [
+      {
+        "role": "Stateless, LB, workers, monitoring, quorum agents",
+        "count": 3,
+        "vcpu": 16,
+        "ram_gib": 32,
+        "ssd_gib": 160,
+        "cpu_rub": 42854.4,
+        "ram_rub": 22809.600000000002,
+        "disk_rub": 6877.4400000000005,
+        "total_rub": 72541.44
+      },
+      {
+        "role": "PostgreSQL",
+        "count": 3,
+        "vcpu": 8,
+        "ram_gib": 32,
+        "ssd_gib": 528,
+        "cpu_rub": 21427.2,
+        "ram_rub": 22809.600000000002,
+        "disk_rub": 22695.552,
+        "total_rub": 66932.352
+      },
+      {
+        "role": "Redis",
+        "count": 2,
+        "vcpu": 2,
+        "ram_gib": 2,
+        "ssd_gib": 16,
+        "cpu_rub": 3571.2,
+        "ram_rub": 950.4000000000001,
+        "disk_rub": 458.49600000000004,
+        "total_rub": 4980.0960000000005
+      },
+      {
+        "role": "OpenSearch",
+        "count": 3,
+        "vcpu": 4,
+        "ram_gib": 8,
+        "ssd_gib": 66,
+        "cpu_rub": 10713.6,
+        "ram_rub": 5702.400000000001,
+        "disk_rub": 2836.944,
+        "total_rub": 19252.944
+      },
+      {
+        "role": "RabbitMQ",
+        "count": 3,
+        "vcpu": 2,
+        "ram_gib": 2,
+        "ssd_gib": 36,
+        "cpu_rub": 5356.8,
+        "ram_rub": 1425.6000000000001,
+        "disk_rub": 1547.424,
+        "total_rub": 8329.824
+      }
+    ],
+    "vm_count": 14,
+    "lines_rub": {
+      "VM CPU": 83923.2,
+      "VM RAM": 53697.600000000006,
+      "SSD with replicas and boot disks": 34415.856,
+      "Object storage for telemetry and optional media": 553.0553148752823,
+      "Object GET/PUT": 2089.3108000000016,
+      "CDN delivery and requests": 47570.66209163666,
+      "NLB and processed API traffic": 774.2046497739851,
+      "Public IP and NAT fixed charge": 474.336,
+      "Internet API and backup export": 4590.463044521212,
+      "Independent backup storage and request reserve (assumed)": 3278.111788034439
+    },
+    "subtotal_rub": 231366.7996888416,
+    "contingency_rub": 46273.35993776832,
+    "budget_rub": 277640.1596266099,
+    "monthly_api_egress_gib": 1480.6459285318851,
+    "monthly_cdn_gib": 38154.423236846924,
+    "monthly_cdn_requests": 836400000.0,
+    "monthly_origin_gets": 41820000.00000004,
+    "backup_gib": 463.0186313390732,
+    "backup_export_gib": 1852.0745253562927,
+    "media_gib": 214.57672119140625,
+    "telemetry_gib": 19.190667224116627
+  },
+  "growth": [
+    {
+      "scale": 1,
+      "mau": 1000000,
+      "sku": 100000,
+      "peak_api_rps": 640.1125000000001,
+      "peak_origin_rps": 161.34259259259272,
+      "sql_primary_gb": 256.11546976,
+      "media_gb": 230.4,
+      "backups_gb": 497.16246976
+    },
+    {
+      "scale": 5,
+      "mau": 5000000,
+      "sku": 500000,
+      "peak_api_rps": 3200.5625,
+      "peak_origin_rps": 806.7129629629637,
+      "sql_primary_gb": 1280.5773488,
+      "media_gb": 1152.0,
+      "backups_gb": 2485.8123488
+    },
+    {
+      "scale": 10,
+      "mau": 10000000,
+      "sku": 1000000,
+      "peak_api_rps": 6401.125,
+      "peak_origin_rps": 1613.4259259259275,
+      "sql_primary_gb": 2561.1546976,
+      "media_gb": 2304.0,
+      "backups_gb": 4971.6246976
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "base",
+      "peak_api_rps": 640.1125000000001,
+      "peak_sql_calls": 541.462037037037,
+      "peak_events": 9.027777777777779,
+      "peak_search_updates": 6.944444444444445,
+      "peak_origin_rps": 161.34259259259275,
+      "peak_origin_mbps": 63.22222222222228
+    },
+    {
+      "scenario": "orders_x2",
+      "peak_api_rps": 648.2689814814815,
+      "peak_sql_calls": 649.0814814814815,
+      "peak_events": 17.36111111111111,
+      "peak_search_updates": 13.194444444444445,
+      "peak_origin_rps": 161.34259259259275,
+      "peak_origin_mbps": 63.22222222222228
+    },
+    {
+      "scenario": "redis_hit_0",
+      "peak_api_rps": 640.1125000000001,
+      "peak_sql_calls": 836.0453703703704,
+      "peak_events": 9.027777777777779,
+      "peak_search_updates": 6.944444444444445,
+      "peak_origin_rps": 161.34259259259275,
+      "peak_origin_mbps": 63.22222222222228
+    },
+    {
+      "scenario": "cdn_hit_80",
+      "peak_api_rps": 640.1125000000001,
+      "peak_sql_calls": 541.462037037037,
+      "peak_events": 9.027777777777779,
+      "peak_search_updates": 6.944444444444445,
+      "peak_origin_rps": 645.3703703703703,
+      "peak_origin_mbps": 252.88888888888883
+    },
+    {
+      "scenario": "cdn_hit_0",
+      "peak_api_rps": 640.1125000000001,
+      "peak_sql_calls": 541.462037037037,
+      "peak_events": 9.027777777777779,
+      "peak_search_updates": 6.944444444444445,
+      "peak_origin_rps": 3226.851851851852,
+      "peak_origin_mbps": 1264.4444444444443
+    }
+  ]
+}

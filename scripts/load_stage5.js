@@ -40,18 +40,19 @@ const minutes = Array.from({ length: Math.max(Math.ceil(duration / 60), Number(_
   operations: new Counter(`minute_operations_${minute}`),
 }));
 const scenarios = {};
+const iterationBudgetSeconds = { checkout: 85, payment: 65, webhook: 75 };
 // Allocate whole arrivals per minute. The rounding error is reported by the runner.
 for (const [name, weight] of Object.entries(weights)) {
   const perMinute = Math.max(1, Math.round(rate * 60 * weight / total));
   scenarios[name] = {
     executor: 'constant-arrival-rate', exec: name, rate: perMinute, timeUnit: '1m',
     duration: `${duration}s`, gracefulStop: '30s',
-    preAllocatedVUs: Math.max(8, Math.ceil(perMinute / 60 * Number(__ENV.VU_PREALLOC_SECONDS || 0.2))),
-    maxVUs: Math.max(10, Math.ceil(perMinute / 60 * 2)),
+    preAllocatedVUs: Math.max(8, Math.ceil(perMinute / 60 * Number(__ENV.VU_PREALLOC_SECONDS || 1))),
+    maxVUs: Math.max(20, Math.ceil(perMinute / 60 * (iterationBudgetSeconds[name] || 25))),
   };
 }
 
-scenarios.media = { executor: 'constant-arrival-rate', exec: 'media', rate: 161, timeUnit: '1s', duration: `${duration}s`, preAllocatedVUs: 20, maxVUs: 100 };
+scenarios.media = { executor: 'constant-arrival-rate', exec: 'media', rate: 161, timeUnit: '1s', duration: `${duration}s`, preAllocatedVUs: Math.max(20, Math.ceil(161 * Number(__ENV.MEDIA_PREALLOC_SECONDS || __ENV.VU_PREALLOC_SECONDS || 1))), maxVUs: Math.ceil(161 * 6) };
 
 export const options = {
   scenarios,
@@ -85,7 +86,7 @@ function params(name, user, body = false) {
 }
 
 function record(name, response, expected = 200) {
-  const minute = Math.min(minutes.length - 1, Math.floor((Date.now() - exec.scenario.startTime) / 60000));
+  const minute = Math.max(0, Math.min(Math.ceil(duration / 60) - 1, Math.floor((Date.now() - exec.scenario.startTime) / 60000)));
   minutes[minute].latency.add(response.timings.duration);
   minutes[minute].errors.add(response.status === 0 || response.status >= 500);
   minutes[minute].operations.add(1);
@@ -162,7 +163,8 @@ export function stockUpdate() {
 export function handleSummary(data) {
   const configuredRate = Object.entries(scenarios).filter(([name]) => name !== "media").reduce((sum, [,scenario]) => sum + scenario.rate / 60, 0);
   data.profile = { run, requestedRate: rate, configuredRate, duration, weights, mediaRate: 161,
-    preallocationSeconds: Number(__ENV.VU_PREALLOC_SECONDS || 0.2),
+    preallocationSeconds: Number(__ENV.VU_PREALLOC_SECONDS || 1),
+    mediaPreallocationSeconds: Number(__ENV.MEDIA_PREALLOC_SECONDS || __ENV.VU_PREALLOC_SECONDS || 1),
     preallocatedVUs: Object.values(scenarios).reduce((sum, scenario) => sum + scenario.preAllocatedVUs, 0),
     maximumVUs: Object.values(scenarios).reduce((sum, scenario) => sum + scenario.maxVUs, 0),
     metricWindows: minutes.length, setupTraffic: "support requests counted separately; provider callbacks run asynchronously" };

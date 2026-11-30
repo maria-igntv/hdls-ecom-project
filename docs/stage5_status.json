@@ -2,28 +2,86 @@
   "implementation_ready": true,
   "load_acceptance_complete": false,
   "load_rerun_deferred_by_user": true,
-  "latest_measured_hour": "stage5_first_hour_results.json",
-  "latest_generator_probe": "stage5_generator_results.json",
+  "latest_measured_hour": "stage5_suspended_hour_results.json",
+  "latest_generator_probe": "stage5_vm_reserved_extended_results.json",
   "current_generator": {
-    "preallocation_seconds": 0.2,
-    "memory_limit": "2 GiB",
-    "go_memory_limit": "1536 MiB",
+    "preallocation_seconds": 1,
+    "media_preallocation_seconds": 1,
+    "memory_limit": "4 GiB",
+    "go_memory_limit": "3 GiB",
+    "go_max_procs": 2,
+    "gc_trace_default": true,
     "requested_primary_rps": 640,
-    "max_vus_unchanged": true,
-    "tested_under_load": false,
-    "preallocated_vus": 219,
-    "max_vus": 1445
+    "max_vus_unchanged_since_timeout_configuration": true,
+    "tested_under_load": true,
+    "preallocated_vus": 859,
+    "max_vus": 17190,
+    "client_metrics_mode": "bounded"
+  },
+  "latest_experiment": {
+    "file": "stage5_vm_reserved_extended_results.json",
+    "environment": "Ubuntu 20.04 KVM x86_64, 8 vCPU, 54 GiB RAM, no swap",
+    "preallocated_vus": 859,
+    "max_vus": 17190,
+    "duration_seconds": 900,
+    "actual_test_seconds": 900.077633523,
+    "operations": 576023,
+    "dropped": 0,
+    "technical_errors": 12,
+    "latency_p95_ms": 41.53041860000002,
+    "latency_p99_ms": 103.85507810000016,
+    "max_client_wall_clock_gap_seconds": 1.6042031347751617e-06,
+    "max_cpu_steal_percent": 21.528,
+    "passed": true
+  },
+  "acceptance_blocker": {
+    "confirmed": [
+      "Короткий и 15-минутный candidate с 859 готовыми VU проходят пороги, но не заменяют длительную проверку",
+      "Пользователь отменил часовой цикл на фазе прогрева; измеряемый час и финальный smoke не начались"
+    ],
+    "observed_but_not_proven_cause": "На ВМ CPU steal около 20%; bounded и off observer с 219 VU оба имели dropped. Единственная причинная роль REST polling или steal не доказана."
+  },
+  "last_health_check": {
+    "project": "hdls-stage5-vm",
+    "readiness_http_200": [
+      18080,
+      18081,
+      18082,
+      18085
+    ],
+    "scrape_targets": 17,
+    "targets_down": 0,
+    "invariant_violations": 0,
+    "unpublished_outbox": 0
   },
   "remaining": [
-    "Повторить короткую проверку генератора и затем полный час 640 RPS",
-    "Проверить итоговые пороги, dropped, live client RPS и инварианты",
-    "Сохранить итоговые ресурсные измерения и обновить приемочный статус"
+    "Полный час и финальный нагрузочный smoke отложены пользователем; запускать только при новом указании",
+    "Перед сдачей сопоставить записку с балльной рубрикой ЛМС, которая не предоставлена"
   ],
   "configuration_validation": {
     "compose_valid": true,
     "k6_inspect_hour_configuration_valid": true,
     "promtool_rules_passed": true,
     "python_syntax_valid": true,
-    "load_started_after_deferral": false
-  }
+    "load_started_after_deferral": false,
+    "offline_amd64_images_loaded_on_vm": 19,
+    "vm_stack_initialized": true,
+    "k6_inspect_final_defaults_valid": true,
+    "historical_load_was_authorized_before_latest_cancellation": true
+  },
+  "cancelled_cycle": "stage5_cancelled_cycle.json",
+  "runtime": {
+    "vm_project": "hdls-stage5-vm",
+    "services_stopped": true,
+    "volumes_preserved": true,
+    "active_load": false
+  },
+  "latest_functional_demo": {
+    "file": "stage5_demo_results.json",
+    "passed": true,
+    "elapsed_seconds": 4.816,
+    "scope": "single purchase, replay, ownership, real async trace and retained PITR evidence; no load test"
+  },
+  "final_documentation_review_complete": true,
+  "architecture_cost_review_complete": true
 }

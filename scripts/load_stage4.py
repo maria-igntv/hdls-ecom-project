@@ -19,7 +19,7 @@ ROOT = stack.ROOT
 def png():
     def chunk(kind, data):
         return struct.pack("!I", len(data)) + kind + data + struct.pack("!I", zlib.crc32(kind + data))
-    rows = b"".join(b"\x00" + random.Random(row).randbytes(200 * 3) for row in range(200))
+    rows = b"".join(b"\x00" + random.Random(row).getrandbits(200 * 3 * 8).to_bytes(200 * 3, "little") for row in range(200))
     return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack("!2I5B", 200, 200, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows)) + chunk(b"IEND", b"")
 
 
@@ -31,26 +31,30 @@ def upload_fixture():
     return result["objectKey"], len(image)
 
 
-def sample(stop, values):
+def sample(stop, values, observer=None):
     while not stop.is_set():
         try:
-            ids = stack.command("ps", "-q").split()
+            ids = subprocess.check_output(["docker", "ps", "-q", "--filter", "label=com.docker.compose.project=" + stack.PROJECT], text=True, timeout=10).split()
             raw = subprocess.check_output(["docker", "stats", "--no-stream", "--format", "{{json .}}", *ids], text=True, timeout=20)
             rss = {}
             for service in ("commerce-1", "commerce-2", "worker-1", "worker-2", "search", "provider"):
                 status = stack.command("exec", "-T", service, "cat", "/proc/1/status")
                 rss[service] = int(next(line.split()[1] for line in status.splitlines() if line.startswith("VmRSS:"))) * 1024
-            values.append({"containers": [json.loads(line) for line in raw.splitlines()], "rss_bytes": rss})
+            row = {"epoch": time.time(), "containers": [json.loads(line) for line in raw.splitlines()], "rss_bytes": rss}
+            if observer:
+                try:row["host"] = observer()
+                except (OSError, subprocess.SubprocessError, ValueError) as error:row["host_error"] = str(error)[:200]
+            values.append(row)
         except (RuntimeError, OSError, subprocess.SubprocessError) as e:
             values.append({"error": str(e)[:500]})
         stop.wait(5)
 
 
-def profile(name, rate, seconds, image_key, image_bytes, output):
+def profile(name, rate, seconds, image_key, image_bytes, output, observer=None):
     name = name + "-" + uuid.uuid4().hex[:8]
     samples = []
     stop = threading.Event()
-    thread = threading.Thread(target=sample, args=(stop, samples), daemon=True)
+    thread = threading.Thread(target=sample, args=(stop, samples, observer), daemon=True)
     before = int(stack.sql("SELECT deadlocks FROM pg_stat_database WHERE datname=current_database()"))
     callbacks_before = int(stack.sql("SELECT count(*) FROM payment_webhooks"))
     thread.start()
@@ -62,7 +66,10 @@ def profile(name, rate, seconds, image_key, image_bytes, output):
     finally:
         stop.set()
         thread.join(timeout=30)
-    data = json.loads((output / f"{name}-k6.json").read_text())
+    (output / f"{name}-resources.json").write_text(json.dumps(samples, indent=2) + "\n")
+    summary_path = output / f"{name}-k6.json"
+    if not summary_path.exists():raise RuntimeError(f"k6 summary is missing: {summary_path}; inspect {name}.log")
+    data = json.loads(summary_path.read_text())
     metric = lambda key: data["metrics"].get(key, {}).get("values", {})
     failures = [key for key, value in data["metrics"].items() if any(not threshold["ok"] for threshold in value.get("thresholds", {}).values())]
     invariant = int(stack.sql("""
@@ -77,13 +84,14 @@ def profile(name, rate, seconds, image_key, image_bytes, output):
         "technical_errors": metric("technical_errors"), "operation_errors": metric("operation_errors"), "support_errors": metric("support_errors"), "dropped": metric("dropped_iterations").get("count", 0),
         "latency_ms": metric("operation_latency"), "by_operation_ms": {key.removeprefix("latency_"): value["values"] for key, value in data["metrics"].items() if key.startswith("latency_")},
         "media_latency_ms": metric("media_latency"), "media_errors": metric("media_errors"), "media_object_bytes": image_bytes,
+        "dropped_by_scenario": {key.removeprefix("dropped_iterations{scenario:").removesuffix("}"): value["values"].get("count", 0) for key, value in data["metrics"].items() if key.startswith("dropped_iterations{scenario:")},
+        "vus": metric("vus"), "vus_max": metric("vus_max"),
         "callbacks_applied": int(stack.sql("SELECT count(*) FROM payment_webhooks"))-callbacks_before,
         "deadlocks": int(stack.sql("SELECT deadlocks FROM pg_stat_database WHERE datname=current_database()"))-before,
         "invariant_violations": invariant, "failed_thresholds": failures,
         "max_rss_bytes": {name: max(s.get("rss_bytes", {}).get(name, 0) for s in samples) for name in ("commerce-1", "commerce-2", "worker-1", "worker-2", "search", "provider")},
         "oom_killed": [row["Name"] for row in restarts if row["State"]["OOMKilled"]], "samples": len(samples),
         "resource_sample_errors": sum("error" in s for s in samples)}
-    (output / f"{name}-resources.json").write_text(json.dumps(samples, indent=2) + "\n")
     print(json.dumps(summary, indent=2), flush=True)
     return summary
 

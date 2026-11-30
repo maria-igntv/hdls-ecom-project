@@ -1,0 +1,7359 @@
+{
+  "project": "hdls-stage5-vm",
+  "warmup": {
+    "mediaRate": 161,
+    "metricWindows": 3,
+    "run": "stage5-warmup-09fcf711",
+    "configuredRate": 640.0166666666665,
+    "duration": 180,
+    "weights": {
+      "imageUpload": 100,
+      "category": 1212000,
+      "search": 1010000,
+      "cartWrite": 121200,
+      "history": 8080,
+      "payment": 9072,
+      "catalogUpdate": 5000,
+      "stockUpdate": 1000,
+      "card": 2828000,
+      "cartRead": 282800,
+      "checkout": 10200,
+      "detail": 32320,
+      "webhook": 10800
+    },
+    "preallocationSeconds": 0.2,
+    "preallocatedVUs": 219,
+    "maximumVUs": 17190,
+    "setupTraffic": "support requests counted separately; provider callbacks run asynchronously",
+    "requestedRate": 640,
+    "k6_exit": 99,
+    "operations": 115166,
+    "http_requests": 146258,
+    "technical_errors": {
+      "passes": 0,
+      "fails": 115166,
+      "rate": 0
+    },
+    "operation_errors": {
+      "rate": 0,
+      "passes": 0,
+      "fails": 115166
+    },
+    "support_errors": {
+      "rate": 0,
+      "passes": 0,
+      "fails": 2113
+    },
+    "dropped": 48,
+    "latency_ms": {
+      "max": 631.052924,
+      "avg": 27.83315309196264,
+      "min": 0.719556,
+      "p(50)": 15.35848,
+      "p(95)": 97.92645425,
+      "p(99)": 179.43804390000042
+    },
+    "by_operation_ms": {
+      "history": {
+        "avg": 31.413870284023687,
+        "min": 2.562662,
+        "p(50)": 16.839237,
+        "p(95)": 107.44039799999997,
+        "p(99)": 169.74405655999993,
+        "max": 192.352476
+      },
+      "cartRead": {
+        "avg": 49.40249095416744,
+        "min": 2.485437,
+        "p(50)": 30.984241,
+        "p(95)": 158.5926565,
+        "p(99)": 244.85821750000034,
+        "max": 423.176551
+      },
+      "webhook": {
+        "p(50)": 69.0500375,
+        "p(95)": 232.2484305,
+        "p(99)": 376.62641775,
+        "max": 461.419535,
+        "avg": 91.21827050884951,
+        "min": 8.959552
+      },
+      "catalogUpdate": {
+        "avg": 60.31651395283021,
+        "min": 7.65839,
+        "p(50)": 46.686443,
+        "p(95)": 162.1148375,
+        "p(99)": 214.08054265,
+        "max": 281.457031
+      },
+      "imageUpload": {
+        "p(95)": 102.62135904999998,
+        "p(99)": 105.92869980999998,
+        "max": 106.755535,
+        "avg": 71.14594174999999,
+        "min": 22.805373,
+        "p(50)": 77.51142949999999
+      },
+      "stockUpdate": {
+        "p(95)": 145.37770639999997,
+        "p(99)": 213.2995668599999,
+        "max": 230.864058,
+        "avg": 66.06181818181818,
+        "min": 10.383434,
+        "p(50)": 58.640756
+      },
+      "category": {
+        "p(99)": 187.25659324000003,
+        "max": 424.059573,
+        "avg": 31.577471869344794,
+        "min": 2.182809,
+        "p(50)": 16.9045005,
+        "p(95)": 115.28628319999993
+      },
+      "cartWrite": {
+        "avg": 63.37200429877338,
+        "min": 4.084203,
+        "p(50)": 43.702417,
+        "p(95)": 184.71825529999984,
+        "p(99)": 273.0737950999988,
+        "max": 471.845288
+      },
+      "search": {
+        "p(99)": 176.4592475699995,
+        "max": 631.052924,
+        "avg": 32.37050003343177,
+        "min": 4.754147,
+        "p(50)": 21.8019705,
+        "p(95)": 90.9755293999999
+      },
+      "payment": {
+        "avg": 115.3616876507936,
+        "min": 13.116973,
+        "p(50)": 87.224307,
+        "p(95)": 350.0142113999999,
+        "p(99)": 439.47256984,
+        "max": 482.649275
+      },
+      "checkout": {
+        "avg": 143.2643313457944,
+        "min": 13.801791,
+        "p(50)": 115.4461385,
+        "p(95)": 346.17590409999997,
+        "p(99)": 446.10158064000007,
+        "max": 554.734905
+      },
+      "card": {
+        "avg": 19.81368904001351,
+        "min": 0.719556,
+        "p(50)": 10.487472,
+        "p(95)": 71.393068,
+        "p(99)": 135.62467031999992,
+        "max": 374.049646
+      },
+      "detail": {
+        "avg": 35.40034034472514,
+        "min": 1.700466,
+        "p(50)": 20.05144,
+        "p(95)": 119.05881979999991,
+        "p(99)": 196.44833591999992,
+        "max": 378.708096
+      }
+    },
+    "media_latency_ms": {
+      "max": 502.266923,
+      "avg": 1.9487959280168308,
+      "min": 0.17764,
+      "p(50)": 0.778159,
+      "p(95)": 5.746713,
+      "p(99)": 22.859600180000285
+    },
+    "media_errors": {
+      "passes": 0,
+      "fails": 28979,
+      "rate": 0
+    },
+    "media_object_bytes": 120303,
+    "dropped_by_scenario": {
+      "category": 4,
+      "webhook": 0,
+      "cartWrite": 0,
+      "history": 0,
+      "catalogUpdate": 0,
+      "card": 0,
+      "imageUpload": 0,
+      "search": 41,
+      "checkout": 0,
+      "payment": 0,
+      "stockUpdate": 0,
+      "cartRead": 2,
+      "detail": 0
+    },
+    "vus": {
+      "value": 3,
+      "min": 2,
+      "max": 78
+    },
+    "vus_max": {
+      "max": 250,
+      "value": 250,
+      "min": 219
+    },
+    "callbacks_applied": 1154,
+    "deadlocks": 0,
+    "invariant_violations": 0,
+    "failed_thresholds": [
+      "dropped_iterations{scenario:category}",
+      "dropped_iterations",
+      "dropped_iterations{scenario:search}",
+      "dropped_iterations{scenario:cartRead}"
+    ],
+    "max_rss_bytes": {
+      "commerce-1": 396996608,
+      "commerce-2": 408276992,
+      "worker-1": 348504064,
+      "worker-2": 359641088,
+      "search": 330166272,
+      "provider": 263069696
+    },
+    "oom_killed": [],
+    "samples": 19,
+    "resource_sample_errors": 1
+  },
+  "soak": {
+    "preallocationSeconds": 0.2,
+    "preallocatedVUs": 219,
+    "setupTraffic": "support requests counted separately; provider callbacks run asynchronously",
+    "run": "stage5-smoke-640-3a724608",
+    "requestedRate": 640,
+    "weights": {
+      "card": 2828000,
+      "detail": 32320,
+      "imageUpload": 100,
+      "catalogUpdate": 5000,
+      "stockUpdate": 1000,
+      "category": 1212000,
+      "search": 1010000,
+      "cartRead": 282800,
+      "cartWrite": 121200,
+      "checkout": 10200,
+      "history": 8080,
+      "payment": 9072,
+      "webhook": 10800
+    },
+    "mediaRate": 161,
+    "maximumVUs": 17190,
+    "metricWindows": 15,
+    "configuredRate": 640.0166666666665,
+    "duration": 900,
+    "k6_exit": 99,
+    "operations": 575299,
+    "http_requests": 730505,
+    "technical_errors": {
+      "fails": 575299,
+      "rate": 0,
+      "passes": 0
+    },
+    "operation_errors": {
+      "rate": 0,
+      "passes": 0,
+      "fails": 575299
+    },
+    "support_errors": {
+      "passes": 0,
+      "fails": 10540,
+      "rate": 0
+    },
+    "dropped": 963,
+    "latency_ms": {
+      "p(95)": 30.423618899999976,
+      "p(99)": 75.88103402000002,
+      "max": 990.08313,
+      "avg": 11.626500041064071,
+      "min": 0.767778,
+      "p(50)": 7.743543
+    },
+    "by_operation_ms": {
+      "card": {
+        "max": 974.330734,
+        "avg": 8.764534732839657,
+        "min": 0.767778,
+        "p(50)": 5.194507,
+        "p(95)": 23.658498499999975,
+        "p(99)": 70.10800437999994
+      },
+      "payment": {
+        "min": 9.368162,
+        "p(50)": 33.651351500000004,
+        "p(95)": 76.21116774999999,
+        "p(99)": 138.01160244999986,
+        "max": 255.984094,
+        "avg": 39.19201989746301
+      },
+      "checkout": {
+        "max": 370.689772,
+        "avg": 54.596711935272,
+        "min": 11.079768,
+        "p(50)": 47.2216465,
+        "p(95)": 106.86964325,
+        "p(99)": 181.07225449999942
+      },
+      "cartRead": {
+        "p(50)": 11.698358,
+        "p(95)": 40.3941775,
+        "p(99)": 105.2285413000003,
+        "max": 977.431289,
+        "avg": 16.74653646807795,
+        "min": 2.04801
+      },
+      "category": {
+        "avg": 11.292060315763248,
+        "min": 2.160422,
+        "p(50)": 7.684516,
+        "p(95)": 26.4443285,
+        "p(99)": 76.05171675000007,
+        "max": 968.41111
+      },
+      "cartWrite": {
+        "avg": 22.506461950415776,
+        "min": 2.657077,
+        "p(50)": 16.825769,
+        "p(95)": 52.074754199999994,
+        "p(99)": 120.30504960000026,
+        "max": 627.884983
+      },
+      "catalogUpdate": {
+        "avg": 25.251002619771864,
+        "min": 3.924223,
+        "p(50)": 17.6641035,
+        "p(95)": 65.340112,
+        "p(99)": 143.59330225,
+        "max": 249.573913
+      },
+      "webhook": {
+        "avg": 36.65465076909411,
+        "min": 7.695413,
+        "p(50)": 30.8215925,
+        "p(95)": 66.7263615,
+        "p(99)": 155.8474225,
+        "max": 985.75602
+      },
+      "history": {
+        "avg": 12.613709072532698,
+        "min": 1.394334,
+        "p(50)": 7.435379,
+        "p(95)": 30.123775,
+        "p(99)": 98.10830500000006,
+        "max": 523.747847
+      },
+      "imageUpload": {
+        "p(99)": 202.23634718,
+        "max": 204.681568,
+        "avg": 86.6719464,
+        "min": 37.290329,
+        "p(50)": 63.960956,
+        "p(95)": 192.45546389999998
+      },
+      "stockUpdate": {
+        "max": 219.762959,
+        "avg": 34.088907103773586,
+        "min": 6.497618,
+        "p(50)": 22.9763525,
+        "p(95)": 92.1096145,
+        "p(99)": 162.07591800000003
+      },
+      "detail": {
+        "min": 1.456903,
+        "p(50)": 8.535635,
+        "p(95)": 32.969093,
+        "p(99)": 86.27894680000003,
+        "max": 567.836236,
+        "avg": 12.888736008628449
+      },
+      "search": {
+        "p(95)": 33.14571109999999,
+        "p(99)": 65.30507049999994,
+        "max": 990.08313,
+        "avg": 16.195710745714614,
+        "min": 4.176118,
+        "p(50)": 12.91494
+      }
+    },
+    "media_latency_ms": {
+      "p(99)": 12.263861300000027,
+      "max": 559.792028,
+      "avg": 1.6298787618652806,
+      "min": 0.160177,
+      "p(50)": 0.7337425,
+      "p(95)": 4.84645875
+    },
+    "media_errors": {
+      "passes": 0,
+      "fails": 144666,
+      "rate": 0
+    },
+    "media_object_bytes": 120303,
+    "dropped_by_scenario": {
+      "checkout": 0,
+      "history": 0,
+      "cartRead": 30,
+      "catalogUpdate": 0,
+      "card": 403,
+      "payment": 0,
+      "stockUpdate": 0,
+      "webhook": 0,
+      "imageUpload": 0,
+      "cartWrite": 6,
+      "category": 160,
+      "search": 129,
+      "detail": 0
+    },
+    "vus": {
+      "value": 5,
+      "min": 1,
+      "max": 122
+    },
+    "vus_max": {
+      "value": 308,
+      "min": 219,
+      "max": 308
+    },
+    "callbacks_applied": 3198,
+    "deadlocks": 0,
+    "invariant_violations": 0,
+    "failed_thresholds": [
+      "dropped_iterations{scenario:cartRead}",
+      "dropped_iterations{scenario:card}",
+      "dropped_iterations",
+      "dropped_iterations{scenario:cartWrite}",
+      "dropped_iterations{scenario:category}",
+      "dropped_iterations{scenario:search}"
+    ],
+    "max_rss_bytes": {
+      "commerce-1": 398385152,
+      "commerce-2": 408719360,
+      "worker-1": 349892608,
+      "worker-2": 360738816,
+      "search": 331112448,
+      "provider": 269664256
+    },
+    "oom_killed": [],
+    "samples": 94,
+    "resource_sample_errors": 0,
+    "actual_test_seconds": 900.098330896,
+    "minute_windows": {
+      "0": {
+        "latency_ms": {
+          "max": 352.37149,
+          "avg": 10.44037646008593,
+          "min": 0.791949,
+          "p(50)": 7.337986,
+          "p(95)": 27.880506399999987,
+          "p(99)": 63.57843055999996
+        },
+        "technical_errors": {
+          "fails": 38395,
+          "rate": 0,
+          "passes": 0
+        },
+        "operations": {
+          "rate": 42.656450614434334,
+          "count": 38395
+        }
+      },
+      "1": {
+        "latency_ms": {
+          "avg": 12.161342631517305,
+          "min": 0.81575,
+          "p(50)": 7.523119,
+          "p(95)": 33.0517894,
+          "p(99)": 105.49934938000011,
+          "max": 317.135477
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38379
+        },
+        "operations": {
+          "count": 38379,
+          "rate": 42.638674778783056
+        }
+      },
+      "2": {
+        "latency_ms": {
+          "min": 0.815729,
+          "p(50)": 7.569115,
+          "p(95)": 29.36807439999995,
+          "p(99)": 74.82926584000005,
+          "max": 268.540144,
+          "avg": 11.171911157720604
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38397
+        },
+        "operations": {
+          "count": 38397,
+          "rate": 42.65867259389075
+        }
+      },
+      "3": {
+        "latency_ms": {
+          "min": 0.896551,
+          "p(50)": 8.145088,
+          "p(95)": 30.265165300000007,
+          "p(99)": 60.510408980000236,
+          "max": 282.652481,
+          "avg": 11.355252998411505
+        },
+        "technical_errors": {
+          "passes": 0,
+          "fails": 38403,
+          "rate": 0
+        },
+        "operations": {
+          "count": 38403,
+          "rate": 42.66533853225998
+        }
+      },
+      "4": {
+        "latency_ms": {
+          "p(99)": 78.98192428000014,
+          "max": 442.43894,
+          "avg": 11.95405280657728,
+          "min": 0.885346,
+          "p(50)": 8.003609,
+          "p(95)": 33.20383960000002
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38253
+        },
+        "operations": {
+          "count": 38253,
+          "rate": 42.498690073029216
+        }
+      },
+      "5": {
+        "latency_ms": {
+          "max": 990.08313,
+          "avg": 14.472264529132648,
+          "min": 0.803767,
+          "p(50)": 8.024814,
+          "p(95)": 32.11641519999999,
+          "p(99)": 117.32141680000088
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 37947
+        },
+        "operations": {
+          "rate": 42.15872721619846,
+          "count": 37947
+        }
+      },
+      "6": {
+        "latency_ms": {
+          "p(50)": 8.162281,
+          "p(95)": 30.060287499999983,
+          "p(99)": 61.597452020000006,
+          "max": 215.171161,
+          "avg": 11.324543102845967,
+          "min": 0.829424
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38407
+        },
+        "operations": {
+          "count": 38407,
+          "rate": 42.669782491172796
+        }
+      },
+      "7": {
+        "latency_ms": {
+          "avg": 12.092461122773662,
+          "min": 0.82395,
+          "p(50)": 7.985467,
+          "p(95)": 31.317411099999994,
+          "p(99)": 90.30354344000031,
+          "max": 507.461733
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38347
+        },
+        "operations": {
+          "count": 38347,
+          "rate": 42.60312310748049
+        }
+      },
+      "8": {
+        "latency_ms": {
+          "min": 0.80113,
+          "p(50)": 8.302202000000001,
+          "p(95)": 34.38887849999998,
+          "p(99)": 85.12722667999988,
+          "max": 356.382997,
+          "avg": 12.447735441818619
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38380
+        },
+        "operations": {
+          "count": 38380,
+          "rate": 42.63978576851126
+        }
+      },
+      "9": {
+        "latency_ms": {
+          "avg": 10.906079197187518,
+          "min": 0.847922,
+          "p(50)": 7.555435,
+          "p(95)": 28.75188664999996,
+          "p(99)": 71.45747621000022,
+          "max": 255.984094
+        },
+        "technical_errors": {
+          "fails": 38400,
+          "rate": 0,
+          "passes": 0
+        },
+        "operations": {
+          "count": 38400,
+          "rate": 42.66200556307536
+        }
+      },
+      "10": {
+        "latency_ms": {
+          "avg": 10.76243655918963,
+          "min": 0.876025,
+          "p(50)": 7.39836,
+          "p(95)": 29.090048099999997,
+          "p(99)": 69.63936448999998,
+          "max": 209.009973
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38402
+        },
+        "operations": {
+          "count": 38402,
+          "rate": 42.66422754253177
+        }
+      },
+      "11": {
+        "latency_ms": {
+          "p(99)": 65.59580848000014,
+          "max": 302.163482,
+          "avg": 10.87219443350785,
+          "min": 0.827984,
+          "p(50)": 7.423804,
+          "p(95)": 29.319605300000006
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38403
+        },
+        "operations": {
+          "count": 38403,
+          "rate": 42.66533853225998
+        }
+      },
+      "12": {
+        "latency_ms": {
+          "min": 0.90341,
+          "p(50)": 7.53032,
+          "p(95)": 29.27965660000001,
+          "p(99)": 68.58598868000003,
+          "max": 305.377692,
+          "avg": 10.98642186916877
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38393
+        },
+        "operations": {
+          "count": 38393,
+          "rate": 42.654228634977926
+        }
+      },
+      "13": {
+        "latency_ms": {
+          "avg": 12.782082590556183,
+          "min": 0.767778,
+          "p(50)": 7.7563615,
+          "p(95)": 30.80229404999998,
+          "p(99)": 101.39811465999922,
+          "max": 634.139037
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38374
+        },
+        "operations": {
+          "count": 38374,
+          "rate": 42.63311983014203
+        }
+      },
+      "14": {
+        "latency_ms": {
+          "max": 216.741496,
+          "avg": 10.705645685259967,
+          "min": 0.836668,
+          "p(50)": 7.540011,
+          "p(95)": 28.040903199999985,
+          "p(99)": 67.94273638
+        },
+        "technical_errors": {
+          "rate": 0,
+          "passes": 0,
+          "fails": 38419
+        },
+        "operations": {
+          "count": 38419,
+          "rate": 42.68311436791126
+        }
+      }
+    },
+    "empty_minute_windows": []
+  },
+  "monitor_samples": [
+    {
+      "elapsed": 0.0002251211553812027,
+      "host_disk_free_bytes": 264925667328,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178779.43,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178779.431,
+            "69"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178779.435,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178779.4361856,
+        "platform": "Linux",
+        "load_average": [
+          12.59,
+          10.66,
+          8.27
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36689891328,
+          "MemAvailable": 52332941312,
+          "Buffers": 2183168,
+          "Cached": 14407278592,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1889950,
+          "nice": 2661,
+          "system": 726587,
+          "idle": 1066485583,
+          "iowait": 38467,
+          "irq": 0,
+          "softirq": 42535,
+          "steal": 2019664
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 14.09,
+              "avg60": 34.83,
+              "avg300": 29.01,
+              "total": 886115382.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 128508.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4625.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 0.61,
+              "avg60": 1.57,
+              "avg300": 1.31,
+              "total": 159933273.0
+            },
+            "full": {
+              "avg10": 0.03,
+              "avg60": 0.05,
+              "avg300": 0.01,
+              "total": 138011690.0
+            }
+          }
+        }
+      },
+      "client": null
+    },
+    {
+      "elapsed": 30.063659058185294,
+      "host_disk_free_bytes": 265039446016,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178809.5,
+            "6"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178809.502,
+            "70"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178809.503,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178809.5045743,
+        "platform": "Linux",
+        "load_average": [
+          11.76,
+          10.64,
+          8.34
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36513472512,
+          "MemAvailable": 52158791680,
+          "Buffers": 2183168,
+          "Cached": 14408523776,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1895845,
+          "nice": 2661,
+          "system": 728820,
+          "idle": 1066497776,
+          "iowait": 38643,
+          "irq": 0,
+          "softirq": 42943,
+          "steal": 2024157
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 21.24,
+              "avg60": 29.4,
+              "avg300": 28.21,
+              "total": 892654121.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 129956.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4628.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.11,
+              "avg60": 1.35,
+              "avg300": 1.27,
+              "total": 160407222.0
+            },
+            "full": {
+              "avg10": 0.14,
+              "avg60": 0.06,
+              "avg300": 0.01,
+              "total": 138241919.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 18335,
+          "rate": 637.8348801659215
+        },
+        "counter_sample_monotonic": 1338113.662077087,
+        "counter_sample_epoch": 1795178809.7299256,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 0,
+          "rate": 0
+        },
+        "vus": {
+          "value": 7
+        },
+        "vus_max": {
+          "value": 219
+        },
+        "minute_latency_0": {
+          "avg": 10.25325099942025,
+          "max": 187.215705,
+          "med": 7.320799,
+          "min": 0.838593,
+          "p(90)": 19.9406194,
+          "p(95)": 27.589038599999995
+        },
+        "minute_technical_errors_0": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 19652712,
+            "nr_periods": 336,
+            "nr_throttled": 0,
+            "throttled_usec": 0
+          },
+          "cpu_sample_monotonic": 1338117.837923611,
+          "memory_bytes": 158351360
+        }
+      },
+      "host_interval": {
+        "cpu_percent": {
+          "user": 23.21,
+          "nice": 0.0,
+          "system": 8.792,
+          "idle": 48.008,
+          "iowait": 0.693,
+          "irq": 0.0,
+          "softirq": 1.606,
+          "steal": 17.69
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 64.62164347013459,
+      "host_disk_free_bytes": 265031565312,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178844.052,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178844.056,
+            "71"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178844.059,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178844.0604126,
+        "platform": "Linux",
+        "load_average": [
+          13.15,
+          11.1,
+          8.58
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36495237120,
+          "MemAvailable": 52148383744,
+          "Buffers": 2183168,
+          "Cached": 14415638528,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1903010,
+          "nice": 2661,
+          "system": 731450,
+          "idle": 1066510855,
+          "iowait": 38866,
+          "irq": 0,
+          "softirq": 43423,
+          "steal": 2029644
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 24.24,
+              "avg60": 27.12,
+              "avg300": 27.77,
+              "total": 901213489.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 130575.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4628.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.03,
+              "avg60": 1.24,
+              "avg300": 1.25,
+              "total": 160989494.0
+            },
+            "full": {
+              "avg10": 0.02,
+              "avg60": 0.05,
+              "avg300": 0.01,
+              "total": 138531504.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 40459,
+          "rate": 639.4657524125384
+        },
+        "counter_sample_monotonic": 1338148.187117823,
+        "counter_sample_epoch": 1795178844.2549663,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 21,
+          "rate": 0.3303512272733066
+        },
+        "vus": {
+          "value": 9
+        },
+        "vus_max": {
+          "value": 230
+        },
+        "minute_latency_0": {
+          "avg": 10.44037646008593,
+          "max": 352.37149,
+          "med": 7.337986,
+          "min": 0.791949,
+          "p(90)": 19.947238799999997,
+          "p(95)": 27.880506399999987
+        },
+        "minute_technical_errors_0": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:search}": {
+            "count": 5,
+            "rate": 0.07732536347917639
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.015390964932881262
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.15249488116841128
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.07522382425321188
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 38303926,
+            "nr_periods": 675,
+            "nr_throttled": 0,
+            "throttled_usec": 0
+          },
+          "cpu_sample_monotonic": 1338151.720776614,
+          "memory_bytes": 168120320
+        }
+      },
+      "client_interval_rps": 640.8102504266952,
+      "client_wall_interval_rps": 640.8102524578044,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 55.046173350149566,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.652,
+          "nice": 0.0,
+          "system": 9.049,
+          "idle": 45.001,
+          "iowait": 0.767,
+          "irq": 0.0,
+          "softirq": 1.652,
+          "steal": 18.879
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 98.52573740598746,
+      "host_disk_free_bytes": 265008226304,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178877.956,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178877.957,
+            "72"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178877.958,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178877.9593081,
+        "platform": "Linux",
+        "load_average": [
+          10.82,
+          10.76,
+          8.56
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36468805632,
+          "MemAvailable": 52129280000,
+          "Buffers": 2183168,
+          "Cached": 14422679552,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1909960,
+          "nice": 2661,
+          "system": 734032,
+          "idle": 1066524033,
+          "iowait": 39067,
+          "irq": 0,
+          "softirq": 43903,
+          "steal": 2034808
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 20.89,
+              "avg60": 25.08,
+              "avg300": 27.21,
+              "total": 909153010.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 131855.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4672.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.03,
+              "avg60": 1.16,
+              "avg300": 1.23,
+              "total": 161528583.0
+            },
+            "full": {
+              "avg10": 0.03,
+              "avg60": 0.05,
+              "avg300": 0.01,
+              "total": 138798419.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 62153,
+          "rate": 639.4955126900367
+        },
+        "counter_sample_monotonic": 1338182.10462777,
+        "counter_sample_epoch": 1795178878.172477,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 21,
+          "rate": 0.21543484986422204
+        },
+        "vus": {
+          "value": 10
+        },
+        "vus_max": {
+          "value": 230
+        },
+        "minute_latency_0": {
+          "avg": 10.44037646008593,
+          "max": 352.37149,
+          "med": 7.337986,
+          "min": 0.791949,
+          "p(90)": 19.947238799999997,
+          "p(95)": 27.880506399999987
+        },
+        "minute_technical_errors_0": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.05045205289688241
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 5,
+            "rate": 0.05023708370889107
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.010007406118700126
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.09930456171836378
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 57422285,
+            "nr_periods": 1021,
+            "nr_throttled": 0,
+            "throttled_usec": 0
+          },
+          "cpu_sample_monotonic": 1338186.377519682,
+          "memory_bytes": 178712576
+        }
+      },
+      "client_interval_rps": 639.6106327946004,
+      "client_wall_interval_rps": 639.6106176906593,
+      "client_wall_clock_gap_seconds": 8.009374141693115e-07,
+      "generator_interval_cpu_percent": 55.16490387593398,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.339,
+          "nice": 0.0,
+          "system": 9.042,
+          "idle": 46.15,
+          "iowait": 0.704,
+          "irq": 0.0,
+          "softirq": 1.681,
+          "steal": 18.084
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 133.1873473310843,
+      "host_disk_free_bytes": 264994312192,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178912.628,
+            "9"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178912.629,
+            "73"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178912.63,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178912.6325006,
+        "platform": "Linux",
+        "load_average": [
+          10.0,
+          10.58,
+          8.58
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36472893440,
+          "MemAvailable": 52143636480,
+          "Buffers": 2183168,
+          "Cached": 14432567296,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1916983,
+          "nice": 2661,
+          "system": 736739,
+          "idle": 1066537339,
+          "iowait": 39260,
+          "irq": 0,
+          "softirq": 44370,
+          "steal": 2040355
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 24.26,
+              "avg60": 24.71,
+              "avg300": 26.9,
+              "total": 917732374.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 131979.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4672.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.08,
+              "avg300": 1.2,
+              "total": 162062370.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.02,
+              "avg300": 0.0,
+              "total": 139049581.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 84334,
+          "rate": 639.6632921312695
+        },
+        "counter_sample_monotonic": 1338216.758137852,
+        "counter_sample_epoch": 1795178912.8259866,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 21,
+          "rate": 0.158828190560291
+        },
+        "vus": {
+          "value": 51
+        },
+        "vus_max": {
+          "value": 230
+        },
+        "minute_latency_1": {
+          "avg": 12.161342631517305,
+          "max": 317.135477,
+          "med": 7.523119,
+          "min": 0.81575,
+          "p(90)": 22.116852600000012,
+          "p(95)": 33.0517894
+        },
+        "minute_technical_errors_1": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:search}": {
+            "count": 5,
+            "rate": 0.0374664538930015
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.007476235160703533
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.07435223291522429
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.03695233150151245
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 76778043,
+            "nr_periods": 1363,
+            "nr_throttled": 0,
+            "throttled_usec": 0
+          },
+          "cpu_sample_monotonic": 1338220.579350506,
+          "memory_bytes": 185200640
+        }
+      },
+      "client_interval_rps": 640.0794594106953,
+      "client_wall_interval_rps": 640.0794680032496,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 56.59275405359607,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.016,
+          "nice": 0.0,
+          "system": 9.257,
+          "idle": 45.501,
+          "iowait": 0.66,
+          "irq": 0.0,
+          "softirq": 1.597,
+          "steal": 18.969
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 167.36939745699055,
+      "host_disk_free_bytes": 264975167488,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178946.797,
+            "6"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178946.801,
+            "74"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178946.805,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178946.8069832,
+        "platform": "Linux",
+        "load_average": [
+          9.28,
+          10.35,
+          8.58
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36178100224,
+          "MemAvailable": 51859312640,
+          "Buffers": 2183168,
+          "Cached": 14442217472,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1924048,
+          "nice": 2661,
+          "system": 739360,
+          "idle": 1066550396,
+          "iowait": 39455,
+          "irq": 0,
+          "softirq": 44845,
+          "steal": 2045743
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 25.44,
+              "avg60": 24.64,
+              "avg300": 26.63,
+              "total": 926385775.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 135917.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4672.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.04,
+              "avg300": 1.17,
+              "total": 162605116.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.01,
+              "avg300": 0.0,
+              "total": 139295446.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 106249,
+          "rate": 639.7997584401818
+        },
+        "counter_sample_monotonic": 1338250.98012663,
+        "counter_sample_epoch": 1795178947.047976,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 21,
+          "rate": 0.12624093903629693
+        },
+        "vus": {
+          "value": 7
+        },
+        "vus_max": {
+          "value": 230
+        },
+        "minute_latency_1": {
+          "avg": 12.161342631517305,
+          "max": 317.135477,
+          "med": 7.523119,
+          "min": 0.81575,
+          "p(90)": 22.116852600000012,
+          "p(95)": 33.0517894
+        },
+        "minute_technical_errors_1": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.05962610409496857
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.02964324160310659
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 5,
+            "rate": 0.029581465765471906
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.0059057335828521145
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 95917056,
+            "nr_periods": 1707,
+            "nr_throttled": 0,
+            "throttled_usec": 0
+          },
+          "cpu_sample_monotonic": 1338254.949709988,
+          "memory_bytes": 188784640
+        }
+      },
+      "client_interval_rps": 640.3777449084733,
+      "client_wall_interval_rps": 640.3777333977151,
+      "client_wall_clock_gap_seconds": 6.151385605335236e-07,
+      "generator_interval_cpu_percent": 55.68464598113153,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.53,
+          "nice": 0.0,
+          "system": 9.1,
+          "idle": 45.335,
+          "iowait": 0.677,
+          "irq": 0.0,
+          "softirq": 1.649,
+          "steal": 18.708
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 201.73699077311903,
+      "host_disk_free_bytes": 264941113344,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795178981.169,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795178981.17,
+            "75"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795178981.172,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795178981.1733704,
+        "platform": "Linux",
+        "load_average": [
+          8.6,
+          10.08,
+          8.55
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36023128064,
+          "MemAvailable": 51721129984,
+          "Buffers": 2183168,
+          "Cached": 14458970112,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1931421,
+          "nice": 2661,
+          "system": 741999,
+          "idle": 1066563125,
+          "iowait": 39661,
+          "irq": 0,
+          "softirq": 45337,
+          "steal": 2051113
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 36.18,
+              "avg60": 27.31,
+              "avg300": 27.02,
+              "total": 937251690.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 138445.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4897.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.02,
+              "avg300": 1.15,
+              "total": 163196812.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 139529548.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 128162,
+          "rate": 639.6443198512438
+        },
+        "counter_sample_monotonic": 1338285.284452085,
+        "counter_sample_epoch": 1795178981.352301,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 23,
+          "rate": 0.11459420769856574
+        },
+        "vus": {
+          "value": 6
+        },
+        "vus_max": {
+          "value": 232
+        },
+        "minute_latency_2": {
+          "avg": 11.171911157720604,
+          "max": 268.540144,
+          "med": 7.569115,
+          "min": 0.815729,
+          "p(90)": 20.943344000000003,
+          "p(95)": 29.36807439999995
+        },
+        "minute_technical_errors_2": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.024662723856931138
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 7,
+            "rate": 0.034460796446494954
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.004915329502119783
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.04898611803210391
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 114936505,
+            "nr_periods": 2052,
+            "nr_throttled": 1,
+            "throttled_usec": 54174
+          },
+          "cpu_sample_monotonic": 1338289.424918298,
+          "memory_bytes": 198619136
+        }
+      },
+      "client_interval_rps": 638.7824191100708,
+      "client_wall_interval_rps": 638.7824300876838,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 55.16848173623261,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 25.593,
+          "nice": 0.0,
+          "system": 9.16,
+          "idle": 44.184,
+          "iowait": 0.715,
+          "irq": 0.0,
+          "softirq": 1.708,
+          "steal": 18.64
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 236.22406323207542,
+      "host_disk_free_bytes": 264920739840,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179015.656,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179015.661,
+            "76"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179015.664,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179015.6656642,
+        "platform": "Linux",
+        "load_average": [
+          12.21,
+          10.77,
+          8.83
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36109664256,
+          "MemAvailable": 51805315072,
+          "Buffers": 2183168,
+          "Cached": 14456061952,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1939534,
+          "nice": 2661,
+          "system": 744695,
+          "idle": 1066574803,
+          "iowait": 39871,
+          "irq": 0,
+          "softirq": 45801,
+          "steal": 2056784
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 46.28,
+              "avg60": 36.48,
+              "avg300": 29.45,
+              "total": 953966745.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 139240.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 4911.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.16,
+              "avg60": 1.08,
+              "avg300": 1.14,
+              "total": 163790455.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 139675688.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 150307,
+          "rate": 639.7910668645944
+        },
+        "counter_sample_monotonic": 1338319.850069221,
+        "counter_sample_epoch": 1795179015.917918,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 23,
+          "rate": 0.0977216982269296
+        },
+        "vus": {
+          "value": 2
+        },
+        "vus_max": {
+          "value": 232
+        },
+        "minute_latency_2": {
+          "avg": 11.171911157720604,
+          "max": 268.540144,
+          "med": 7.569115,
+          "min": 0.815729,
+          "p(90)": 20.943344000000003,
+          "p(95)": 29.36807439999995
+        },
+        "minute_technical_errors_2": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 5,
+            "rate": 0.021093913204806185
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 7,
+            "rate": 0.02948726116601262
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 1,
+            "rate": 0.004205940206951699
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 10,
+            "rate": 0.0419256839456174
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 134342873,
+            "nr_periods": 2400,
+            "nr_throttled": 1,
+            "throttled_usec": 54174
+          },
+          "cpu_sample_monotonic": 1338324.298272541,
+          "memory_bytes": 209481728
+        }
+      },
+      "client_interval_rps": 640.66554671212,
+      "client_wall_interval_rps": 640.6655476701524,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 55.648125685620286,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 28.139,
+          "nice": 0.0,
+          "system": 9.351,
+          "idle": 40.504,
+          "iowait": 0.728,
+          "irq": 0.0,
+          "softirq": 1.609,
+          "steal": 19.669
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 271.1631557410583,
+      "host_disk_free_bytes": 264907030528,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179050.597,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179050.6,
+            "77"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179050.604,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179050.6051772,
+        "platform": "Linux",
+        "load_average": [
+          10.88,
+          10.65,
+          8.87
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36129759232,
+          "MemAvailable": 51802365952,
+          "Buffers": 2183168,
+          "Cached": 14432665600,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1947671,
+          "nice": 2661,
+          "system": 747460,
+          "idle": 1066586795,
+          "iowait": 40065,
+          "irq": 0,
+          "softirq": 46257,
+          "steal": 2062465
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 45.66,
+              "avg60": 40.68,
+              "avg300": 31.32,
+              "total": 970296425.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 142828.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5042.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.04,
+              "avg300": 1.13,
+              "total": 164357259.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 139809482.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 172502,
+          "rate": 639.2064479509474
+        },
+        "counter_sample_monotonic": 1338354.783960806,
+        "counter_sample_epoch": 1795179050.8518093,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 223,
+          "rate": 0.8252482889456674
+        },
+        "vus": {
+          "value": 2
+        },
+        "vus_max": {
+          "value": 242
+        },
+        "minute_latency_3": {
+          "avg": 11.355252998411505,
+          "max": 282.652481,
+          "med": 8.145088,
+          "min": 0.896551,
+          "p(90)": 22.054367000000006,
+          "p(95)": 30.265165300000007
+        },
+        "minute_technical_errors_3": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:search}": {
+            "count": 35,
+            "rate": 0.12890158305182142
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 8,
+            "rate": 0.02941853953855849
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 88,
+            "rate": 0.3226892893173181
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 38,
+            "rate": 0.13887198779541557
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 153422115,
+            "nr_periods": 2746,
+            "nr_throttled": 1,
+            "throttled_usec": 54174
+          },
+          "cpu_sample_monotonic": 1338358.985709583,
+          "memory_bytes": 219803648
+        }
+      },
+      "client_interval_rps": 635.3429003488584,
+      "client_wall_interval_rps": 635.3429055953944,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 55.00332001166908,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.843,
+          "nice": 0.0,
+          "system": 9.461,
+          "idle": 41.033,
+          "iowait": 0.664,
+          "irq": 0.0,
+          "softirq": 1.56,
+          "steal": 19.439
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 305.8672715520952,
+      "host_disk_free_bytes": 264899608576,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179085.298,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179085.3,
+            "78"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179085.304,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179085.3048353,
+        "platform": "Linux",
+        "load_average": [
+          10.09,
+          10.55,
+          8.9
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36101513216,
+          "MemAvailable": 51780542464,
+          "Buffers": 2183168,
+          "Cached": 14438543360,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1955825,
+          "nice": 2661,
+          "system": 750219,
+          "idle": 1066598536,
+          "iowait": 40257,
+          "irq": 0,
+          "softirq": 46742,
+          "steal": 2068133
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 45.69,
+              "avg60": 43.36,
+              "avg300": 33.06,
+              "total": 986943563.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 143090.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5042.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.02,
+              "avg60": 1.04,
+              "avg300": 1.12,
+              "total": 164928161.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 139946878.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 194714,
+          "rate": 639.3768238952999
+        },
+        "counter_sample_monotonic": 1338389.451974923,
+        "counter_sample_epoch": 1795179085.5198238,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 223,
+          "rate": 0.731299848217955
+        },
+        "vus": {
+          "value": 8
+        },
+        "vus_max": {
+          "value": 242
+        },
+        "minute_latency_4": {
+          "avg": 11.95405280657728,
+          "max": 442.43894,
+          "med": 8.003609,
+          "min": 0.885346,
+          "p(90)": 22.91822580000001,
+          "p(95)": 33.20383960000002
+        },
+        "minute_technical_errors_4": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 8,
+            "rate": 0.026104277265158186
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 88,
+            "rate": 0.2864929473216997
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 38,
+            "rate": 0.12334584688100839
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 35,
+            "rate": 0.11347154763991611
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 172564049,
+            "nr_periods": 3092,
+            "nr_throttled": 1,
+            "throttled_usec": 54174
+          },
+          "cpu_sample_monotonic": 1338393.559667311,
+          "memory_bytes": 224854016
+        }
+      },
+      "client_interval_rps": 640.7058657875467,
+      "client_wall_interval_rps": 640.7058582228984,
+      "client_wall_clock_gap_seconds": 4.093162715435028e-07,
+      "generator_interval_cpu_percent": 55.36518020470575,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 28.118,
+          "nice": 0.0,
+          "system": 9.514,
+          "idle": 40.488,
+          "iowait": 0.662,
+          "irq": 0.0,
+          "softirq": 1.672,
+          "steal": 19.546
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 340.4162270149682,
+      "host_disk_free_bytes": 264734470144,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179119.845,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179119.848,
+            "80"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179119.85,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179119.8506482,
+        "platform": "Linux",
+        "load_average": [
+          11.83,
+          10.86,
+          9.07
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36004581376,
+          "MemAvailable": 51660161024,
+          "Buffers": 2183168,
+          "Cached": 14414680064,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1964040,
+          "nice": 2661,
+          "system": 752896,
+          "idle": 1066610278,
+          "iowait": 40459,
+          "irq": 0,
+          "softirq": 47200,
+          "steal": 2073766
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 47.31,
+              "avg60": 45.01,
+              "avg300": 34.69,
+              "total": 1003307142.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 146064.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5053.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.02,
+              "avg300": 1.1,
+              "total": 165491547.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 140088842.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 216805,
+          "rate": 639.3777558356065
+        },
+        "counter_sample_monotonic": 1338424.009676931,
+        "counter_sample_epoch": 1795179120.077526,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 223,
+          "rate": 0.6567838802372548
+        },
+        "vus": {
+          "value": 22
+        },
+        "vus_max": {
+          "value": 242
+        },
+        "minute_latency_4": {
+          "avg": 11.95405280657728,
+          "max": 442.43894,
+          "med": 8.003609,
+          "min": 0.885346,
+          "p(90)": 22.91822580000001,
+          "p(95)": 33.20383960000002
+        },
+        "minute_technical_errors_4": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 38,
+            "rate": 0.11125402897849247
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 35,
+            "rate": 0.10232047721640561
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 8,
+            "rate": 0.023359919349514965
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 88,
+            "rate": 0.2563913328278764
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 192174294,
+            "nr_periods": 3442,
+            "nr_throttled": 2,
+            "throttled_usec": 153200
+          },
+          "cpu_sample_monotonic": 1338428.510539602,
+          "memory_bytes": 243089408
+        }
+      },
+      "client_interval_rps": 639.2496814437116,
+      "client_wall_interval_rps": 639.2496759868566,
+      "client_wall_clock_gap_seconds": 2.949964255094528e-07,
+      "generator_interval_cpu_percent": 56.10802739531826,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 28.399,
+          "nice": 0.0,
+          "system": 9.254,
+          "idle": 40.592,
+          "iowait": 0.698,
+          "irq": 0.0,
+          "softirq": 1.583,
+          "steal": 19.473
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 375.3172966481652,
+      "host_disk_free_bytes": 264693100544,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179154.745,
+            "3"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179154.747,
+            "81"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179154.749,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179154.7497215,
+        "platform": "Linux",
+        "load_average": [
+          12.84,
+          11.23,
+          9.26
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36070584320,
+          "MemAvailable": 51777044480,
+          "Buffers": 2183168,
+          "Cached": 14465212416,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1972113,
+          "nice": 2661,
+          "system": 755571,
+          "idle": 1066622369,
+          "iowait": 40663,
+          "irq": 0,
+          "softirq": 47642,
+          "steal": 2079229
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 46.2,
+              "avg60": 45.45,
+              "avg300": 35.96,
+              "total": 1019632049.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 147219.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5055.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.3,
+              "avg60": 1.07,
+              "avg300": 1.1,
+              "total": 166085871.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 140241412.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 238769,
+          "rate": 638.2411118690367
+        },
+        "counter_sample_monotonic": 1338459.02125593,
+        "counter_sample_epoch": 1795179155.089105,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 806,
+          "rate": 2.1526062812797004
+        },
+        "vus": {
+          "value": 7
+        },
+        "vus_max": {
+          "value": 261
+        },
+        "minute_latency_5": {
+          "avg": 14.472264529132648,
+          "max": 990.08313,
+          "med": 8.024814,
+          "min": 0.803767,
+          "p(90)": 22.327575000000003,
+          "p(95)": 32.11641519999999
+        },
+        "minute_technical_errors_5": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 28,
+            "rate": 0.07446610081690863
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.015935849615788516
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 335,
+            "rate": 0.8894093909229119
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 138,
+            "rate": 0.36555010227579215
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 114,
+            "rate": 0.3016590000484646
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 210697011,
+            "nr_periods": 3785,
+            "nr_throttled": 2,
+            "throttled_usec": 153200
+          },
+          "cpu_sample_monotonic": 1338462.961506494,
+          "memory_bytes": 243564544
+        }
+      },
+      "client_interval_rps": 627.3353167142518,
+      "client_wall_interval_rps": 627.3353203103824,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 53.76544890026303,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.888,
+          "nice": 0.0,
+          "system": 9.241,
+          "idle": 41.768,
+          "iowait": 0.705,
+          "irq": 0.0,
+          "softirq": 1.527,
+          "steal": 18.872
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 409.75129666016437,
+      "host_disk_free_bytes": 264661467136,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179189.18,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179189.182,
+            "82"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179189.183,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179189.1847475,
+        "platform": "Linux",
+        "load_average": [
+          10.85,
+          10.93,
+          9.23
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36090613760,
+          "MemAvailable": 51710128128,
+          "Buffers": 2183168,
+          "Cached": 14377721856,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1980119,
+          "nice": 2661,
+          "system": 758213,
+          "idle": 1066634432,
+          "iowait": 40866,
+          "irq": 0,
+          "softirq": 48128,
+          "steal": 2084623
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 47.36,
+              "avg60": 46.13,
+              "avg300": 37.18,
+              "total": 1036094523.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 167324.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5249.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.05,
+              "avg60": 1.1,
+              "avg300": 1.1,
+              "total": 166670111.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 140384333.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 260757,
+          "rate": 638.4566707568864
+        },
+        "counter_sample_monotonic": 1338493.333635165,
+        "counter_sample_epoch": 1795179189.4014843,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 806,
+          "rate": 1.9707896116947925
+        },
+        "vus": {
+          "value": 5
+        },
+        "vus_max": {
+          "value": 261
+        },
+        "minute_latency_5": {
+          "avg": 14.472264529132648,
+          "max": 990.08313,
+          "med": 8.024814,
+          "min": 0.803767,
+          "p(90)": 22.327575000000003,
+          "p(95)": 32.11641519999999
+        },
+        "minute_technical_errors_5": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:card}": {
+            "count": 335,
+            "rate": 0.8156686063534948
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 138,
+            "rate": 0.335351809954521
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 114,
+            "rate": 0.2768047582947157
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 28,
+            "rate": 0.06792361039957208
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.014536498702271987
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 229807481,
+            "nr_periods": 4134,
+            "nr_throttled": 2,
+            "throttled_usec": 153200
+          },
+          "cpu_sample_monotonic": 1338497.83202745,
+          "memory_bytes": 244875264
+        }
+      },
+      "client_interval_rps": 640.8182845453141,
+      "client_wall_interval_rps": 640.8182822059033,
+      "client_wall_clock_gap_seconds": 1.2526288628578186e-07,
+      "generator_interval_cpu_percent": 54.80408515885936,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.804,
+          "nice": 0.0,
+          "system": 9.176,
+          "idle": 41.894,
+          "iowait": 0.705,
+          "irq": 0.0,
+          "softirq": 1.688,
+          "steal": 18.733
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 444.63928018603474,
+      "host_disk_free_bytes": 264638078976,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179224.076,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179224.078,
+            "83"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179224.08,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179224.0830865,
+        "platform": "Linux",
+        "load_average": [
+          8.36,
+          10.33,
+          9.09
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36081205248,
+          "MemAvailable": 51702104064,
+          "Buffers": 2183168,
+          "Cached": 14378655744,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1988346,
+          "nice": 2661,
+          "system": 760979,
+          "idle": 1066646373,
+          "iowait": 41078,
+          "irq": 0,
+          "softirq": 48618,
+          "steal": 2090168
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 46.64,
+              "avg60": 46.64,
+              "avg300": 38.37,
+              "total": 1052739977.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 171306.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5598.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.2,
+              "avg60": 1.11,
+              "avg300": 1.1,
+              "total": 167266921.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 140543663.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 283045,
+          "rate": 638.4466969263385
+        },
+        "counter_sample_monotonic": 1338528.252660365,
+        "counter_sample_epoch": 1795179224.320509,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 889,
+          "rate": 2.003464576228503
+        },
+        "vus": {
+          "value": 11
+        },
+        "vus_max": {
+          "value": 272
+        },
+        "minute_latency_6": {
+          "avg": 11.324543102845967,
+          "max": 215.171161,
+          "med": 8.162281,
+          "min": 0.829424,
+          "p(90)": 21.751858600000002,
+          "p(95)": 30.060287499999983
+        },
+        "minute_technical_errors_6": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 28,
+            "rate": 0.06285151672029854
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.013452582276583823
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 368,
+            "rate": 0.8247315055483129
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 149,
+            "rate": 0.3332800896417504
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.26818973068489754
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 249535590,
+            "nr_periods": 4481,
+            "nr_throttled": 2,
+            "throttled_usec": 153200
+          },
+          "cpu_sample_monotonic": 1338532.553523169,
+          "memory_bytes": 258498560
+        }
+      },
+      "client_interval_rps": 638.2766950745547,
+      "client_wall_interval_rps": 638.276704109739,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 56.818142742754695,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 28.193,
+          "nice": 0.0,
+          "system": 9.479,
+          "idle": 40.92,
+          "iowait": 0.727,
+          "irq": 0.0,
+          "softirq": 1.679,
+          "steal": 19.002
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 479.41994361719117,
+      "host_disk_free_bytes": 264626880512,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179258.85,
+            "2"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179258.855,
+            "84"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179258.856,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179258.8573256,
+        "platform": "Linux",
+        "load_average": [
+          10.01,
+          10.51,
+          9.2
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36016812032,
+          "MemAvailable": 51659177984,
+          "Buffers": 2183168,
+          "Cached": 14399647744,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 1996462,
+          "nice": 2661,
+          "system": 763739,
+          "idle": 1066658413,
+          "iowait": 41309,
+          "irq": 0,
+          "softirq": 49089,
+          "steal": 2095604
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 45.27,
+              "avg60": 46.6,
+              "avg300": 39.3,
+              "total": 1069248467.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 171533.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5598.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.21,
+              "avg60": 1.23,
+              "avg300": 1.13,
+              "total": 167957476.0
+            },
+            "full": {
+              "avg10": 0.02,
+              "avg60": 0.02,
+              "avg300": 0.0,
+              "total": 140715684.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 305315,
+          "rate": 638.5864784982192
+        },
+        "counter_sample_monotonic": 1338563.038470739,
+        "counter_sample_epoch": 1795179259.1063197,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 891,
+          "rate": 1.86178736195342
+        },
+        "vus": {
+          "value": 22
+        },
+        "vus_max": {
+          "value": 274
+        },
+        "minute_latency_6": {
+          "avg": 11.324543102845967,
+          "max": 215.171161,
+          "med": 8.162281,
+          "min": 0.829424,
+          "p(90)": 21.751858600000002,
+          "p(95)": 30.060287499999983
+        },
+        "minute_technical_errors_6": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.06244422894214232
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.012474353712499832
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 368,
+            "rate": 0.7647866449741091
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 149,
+            "rate": 0.3089579951244571
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.24863770230167748
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 269307897,
+            "nr_periods": 4832,
+            "nr_throttled": 2,
+            "throttled_usec": 153200
+          },
+          "cpu_sample_monotonic": 1338567.704019437,
+          "memory_bytes": 270487552
+        }
+      },
+      "client_interval_rps": 640.2035703809058,
+      "client_wall_interval_rps": 640.2035642147159,
+      "client_wall_clock_gap_seconds": 3.350432962179184e-07,
+      "generator_interval_cpu_percent": 56.25043484208017,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.934,
+          "nice": 0.0,
+          "system": 9.5,
+          "idle": 41.44,
+          "iowait": 0.795,
+          "irq": 0.0,
+          "softirq": 1.621,
+          "steal": 18.71
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 514.4915956570767,
+      "host_disk_free_bytes": 264614105088,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179293.923,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179293.925,
+            "85"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179293.927,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179293.928241,
+        "platform": "Linux",
+        "load_average": [
+          9.39,
+          10.31,
+          9.18
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36032999424,
+          "MemAvailable": 51676864512,
+          "Buffers": 2183168,
+          "Cached": 14400647168,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2004673,
+          "nice": 2661,
+          "system": 766459,
+          "idle": 1066670550,
+          "iowait": 41515,
+          "irq": 0,
+          "softirq": 49577,
+          "steal": 2101238
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 45.35,
+              "avg60": 46.27,
+              "avg300": 40.09,
+              "total": 1085532474.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 173014.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 5604.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.11,
+              "avg60": 1.17,
+              "avg300": 1.13,
+              "total": 168567767.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 140868549.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 327746,
+          "rate": 638.5846968130354
+        },
+        "counter_sample_monotonic": 1338598.156704363,
+        "counter_sample_epoch": 1795179294.224553,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 892,
+          "rate": 1.7367323480620784
+        },
+        "vus": {
+          "value": 12
+        },
+        "vus_max": {
+          "value": 275
+        },
+        "minute_latency_7": {
+          "avg": 12.092461122773662,
+          "max": 507.461733,
+          "med": 7.985467,
+          "min": 0.82395,
+          "p(90)": 22.02839920000001,
+          "p(95)": 31.317411099999994
+        },
+        "minute_technical_errors_7": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 149,
+            "rate": 0.28872121249579974
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.23230706097208217
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.05803118092071573
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.011592101751729936
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 368,
+            "rate": 0.7107134100146135
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 289348131,
+            "nr_periods": 5186,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338603.007162956,
+          "memory_bytes": 270680064
+        }
+      },
+      "client_interval_rps": 638.728024883495,
+      "client_wall_interval_rps": 638.728028186567,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 56.766146021040775,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.932,
+          "nice": 0.0,
+          "system": 9.253,
+          "idle": 41.288,
+          "iowait": 0.701,
+          "irq": 0.0,
+          "softirq": 1.66,
+          "steal": 19.166
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 549.8284267301206,
+      "host_disk_free_bytes": 264542138368,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179329.261,
+            "5"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179329.265,
+            "86"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179329.269,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179329.269907,
+        "platform": "Linux",
+        "load_average": [
+          11.22,
+          10.72,
+          9.36
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36105961472,
+          "MemAvailable": 51734958080,
+          "Buffers": 2183168,
+          "Cached": 14385139712,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2012761,
+          "nice": 2661,
+          "system": 769280,
+          "idle": 1066682938,
+          "iowait": 41693,
+          "irq": 0,
+          "softirq": 50029,
+          "steal": 2106929
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 41.47,
+              "avg60": 45.46,
+              "avg300": 40.62,
+              "total": 1101305306.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 198564.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 6381.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 0.97,
+              "avg60": 1.07,
+              "avg300": 1.1,
+              "total": 169099326.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 141010878.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 350387,
+          "rate": 638.731880645987
+        },
+        "counter_sample_monotonic": 1338633.48167826,
+        "counter_sample_epoch": 1795179329.5495267,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.6885869600794823
+        },
+        "vus": {
+          "value": 8
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_8": {
+          "avg": 12.447735441818619,
+          "max": 356.382997,
+          "med": 8.302202000000001,
+          "min": 0.80113,
+          "p(90)": 23.390531099999997,
+          "p(95)": 34.38887849999998
+        },
+        "minute_technical_errors_8": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.054461265016391466
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.010883444445793998
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.6945298339231301
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.2770287849425804
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.21714329490417394
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 309157353,
+            "nr_periods": 5533,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338637.752228491,
+          "memory_bytes": 289234944
+        }
+      },
+      "client_interval_rps": 640.9346562000817,
+      "client_wall_interval_rps": 640.9346618946649,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 57.013051191606515,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 27.308,
+          "nice": 0.0,
+          "system": 9.525,
+          "idle": 41.826,
+          "iowait": 0.601,
+          "irq": 0.0,
+          "softirq": 1.526,
+          "steal": 19.215
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 584.5477390550077,
+      "host_disk_free_bytes": 264508497920,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179363.977,
+            "6"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179363.98,
+            "87"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179363.983,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179363.984957,
+        "platform": "Linux",
+        "load_average": [
+          9.17,
+          10.27,
+          9.26
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36239818752,
+          "MemAvailable": 51873853440,
+          "Buffers": 2183168,
+          "Cached": 14389891072,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2019882,
+          "nice": 2661,
+          "system": 771881,
+          "idle": 1066696309,
+          "iowait": 41893,
+          "irq": 0,
+          "softirq": 50501,
+          "steal": 2112469
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.13,
+              "avg60": 35.16,
+              "avg300": 38.55,
+              "total": 1109424441.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 199595.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 6386.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.03,
+              "avg300": 1.09,
+              "total": 169642301.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 141268880.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 372502,
+          "rate": 638.7314172958553
+        },
+        "counter_sample_monotonic": 1338668.11607637,
+        "counter_sample_epoch": 1795179364.183925,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.5886272246487116
+        },
+        "vus": {
+          "value": 3
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_8": {
+          "avg": 12.447735441818619,
+          "max": 356.382997,
+          "med": 8.302202000000001,
+          "min": 0.80113,
+          "p(90)": 23.390531099999997,
+          "p(95)": 34.38887849999998
+        },
+        "minute_technical_errors_8": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.6546081219944846
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.2611131661525657
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.20468103540623547
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.051142022514405285
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.010219139503271637
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 329045809,
+            "nr_periods": 5878,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338672.223833403,
+          "memory_bytes": 297431040
+        }
+      },
+      "client_interval_rps": 638.5270484498108,
+      "client_wall_interval_rps": 638.5270463851112,
+      "client_wall_clock_gap_seconds": 1.1199153959751129e-07,
+      "generator_interval_cpu_percent": 57.695184342962364,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.3,
+          "nice": 0.0,
+          "system": 8.876,
+          "idle": 45.627,
+          "iowait": 0.682,
+          "irq": 0.0,
+          "softirq": 1.611,
+          "steal": 18.905
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 619.0452350380365,
+      "host_disk_free_bytes": 264503525376,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179398.476,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179398.479,
+            "88"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179398.48,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179398.4813726,
+        "platform": "Linux",
+        "load_average": [
+          9.14,
+          10.15,
+          9.26
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36187332608,
+          "MemAvailable": 51826372608,
+          "Buffers": 2183168,
+          "Cached": 14394232832,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2026943,
+          "nice": 2661,
+          "system": 774507,
+          "idle": 1066709596,
+          "iowait": 42085,
+          "irq": 0,
+          "softirq": 50976,
+          "steal": 2117923
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.97,
+              "avg60": 30.09,
+              "avg300": 36.9,
+              "total": 1117713571.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 200478.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 6389.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.25,
+              "avg60": 1.1,
+              "avg300": 1.09,
+              "total": 170195282.0
+            },
+            "full": {
+              "avg10": 0.09,
+              "avg60": 0.02,
+              "avg300": 0.0,
+              "total": 141525294.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 394611,
+          "rate": 638.8564099634243
+        },
+        "counter_sample_monotonic": 1338702.597190987,
+        "counter_sample_epoch": 1795179398.6650393,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.500043047470791
+        },
+        "vus": {
+          "value": 6
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_9": {
+          "avg": 10.906079197187518,
+          "max": 255.984094,
+          "med": 7.555435,
+          "min": 0.847922,
+          "p(90)": 20.518409199999997,
+          "p(95)": 28.75188664999996
+        },
+        "minute_technical_errors_9": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.19369485499323993
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.048382748390991576
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.009669375751463193
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.6170952817839906
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.2461597031439139
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 349429658,
+            "nr_periods": 6224,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338706.880425896,
+          "memory_bytes": 297631744
+        }
+      },
+      "client_interval_rps": 641.1915695163283,
+      "client_wall_interval_rps": 641.1915737853028,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 58.81665661201177,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.269,
+          "nice": 0.0,
+          "system": 9.026,
+          "idle": 45.668,
+          "iowait": 0.66,
+          "irq": 0.0,
+          "softirq": 1.633,
+          "steal": 18.745
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 653.7693618871272,
+      "host_disk_free_bytes": 264448749568,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179433.202,
+            "13"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179433.205,
+            "90"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179433.207,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179433.2076073,
+        "platform": "Linux",
+        "load_average": [
+          8.95,
+          10.0,
+          9.25
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36343205888,
+          "MemAvailable": 51990708224,
+          "Buffers": 2183168,
+          "Cached": 14402433024,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9931
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2034107,
+          "nice": 2661,
+          "system": 777094,
+          "idle": 1066723099,
+          "iowait": 42268,
+          "irq": 0,
+          "softirq": 51448,
+          "steal": 2123289
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.17,
+              "avg60": 26.83,
+              "avg300": 35.33,
+              "total": 1125829533.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 203070.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7106.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.05,
+              "avg300": 1.07,
+              "total": 170717108.0
+            },
+            "full": {
+              "avg10": 0.02,
+              "avg60": 0.03,
+              "avg300": 0.0,
+              "total": 141776319.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 416878,
+          "rate": 638.9105302055299
+        },
+        "counter_sample_monotonic": 1338737.39630888,
+        "counter_sample_epoch": 1795179433.4641576,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.4199830605636934
+        },
+        "vus": {
+          "value": 9
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_9": {
+          "avg": 10.906079197187518,
+          "max": 255.984094,
+          "med": 7.555435,
+          "min": 0.847922,
+          "p(90)": 20.518409199999997,
+          "p(95)": 28.75188664999996
+        },
+        "minute_technical_errors_9": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.045831433721693036
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.009159065298010336
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.584491948782987
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.23318336404205028
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.18279883110940254
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 369873500,
+            "nr_periods": 6571,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338741.554604784,
+          "memory_bytes": 297799680
+        }
+      },
+      "client_interval_rps": 639.8725412660973,
+      "client_wall_interval_rps": 639.8725341421829,
+      "client_wall_clock_gap_seconds": 3.8743019104003906e-07,
+      "generator_interval_cpu_percent": 58.95984463285855,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.471,
+          "nice": 0.0,
+          "system": 8.837,
+          "idle": 46.125,
+          "iowait": 0.625,
+          "irq": 0.0,
+          "softirq": 1.612,
+          "steal": 18.33
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 688.3637469841633,
+      "host_disk_free_bytes": 264427622400,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179467.794,
+            "7"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179467.795,
+            "91"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179467.796,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179467.7976642,
+        "platform": "Linux",
+        "load_average": [
+          10.14,
+          10.2,
+          9.34
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36190298112,
+          "MemAvailable": 51847450624,
+          "Buffers": 2183168,
+          "Cached": 14411730944,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9932
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2041384,
+          "nice": 2661,
+          "system": 779668,
+          "idle": 1066736438,
+          "iowait": 42470,
+          "irq": 0,
+          "softirq": 51924,
+          "steal": 2128637
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.25,
+              "avg60": 25.04,
+              "avg300": 33.95,
+              "total": 1133906282.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 204358.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7121.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.0,
+              "avg60": 1.02,
+              "avg300": 1.06,
+              "total": 171249227.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.01,
+              "avg300": 0.0,
+              "total": 142035620.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 438967,
+          "rate": 638.9659156287447
+        },
+        "counter_sample_monotonic": 1338771.909952834,
+        "counter_sample_epoch": 1795179467.977802,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.3487089553474483
+        },
+        "vus": {
+          "value": 4
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_10": {
+          "avg": 10.76243655918963,
+          "max": 209.009973,
+          "med": 7.39836,
+          "min": 0.876025,
+          "p(90)": 20.6013637,
+          "p(95)": 29.090048099999997
+        },
+        "minute_technical_errors_10": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.5558335894268509
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.22159660662029015
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.17370170242165997
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.043405123378211376
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.008673209306103147
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 390985712,
+            "nr_periods": 6924,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338776.8558589,
+          "memory_bytes": 306692096
+        }
+      },
+      "client_interval_rps": 640.0077612631359,
+      "client_wall_interval_rps": 640.0077519372884,
+      "client_wall_clock_gap_seconds": 5.029141902923584e-07,
+      "generator_interval_cpu_percent": 59.80584126168995,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.908,
+          "nice": 0.0,
+          "system": 8.81,
+          "idle": 45.656,
+          "iowait": 0.691,
+          "irq": 0.0,
+          "softirq": 1.629,
+          "steal": 18.305
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 723.7331826691516,
+      "host_disk_free_bytes": 264431742976,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179503.163,
+            "4"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179503.165,
+            "92"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179503.168,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179503.1697638,
+        "platform": "Linux",
+        "load_average": [
+          8.69,
+          9.83,
+          9.25
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36301553664,
+          "MemAvailable": 51959894016,
+          "Buffers": 2183168,
+          "Cached": 14412435456,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9933
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2048859,
+          "nice": 2661,
+          "system": 782415,
+          "idle": 1066749711,
+          "iowait": 42692,
+          "irq": 0,
+          "softirq": 52422,
+          "steal": 2134297
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.81,
+              "avg60": 24.4,
+              "avg300": 32.78,
+              "total": 1142575827.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 204501.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7121.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.36,
+              "avg60": 1.1,
+              "avg300": 1.07,
+              "total": 171877672.0
+            },
+            "full": {
+              "avg10": 0.36,
+              "avg60": 0.09,
+              "avg300": 0.01,
+              "total": 142326092.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 461622,
+          "rate": 639.0073416325486
+        },
+        "counter_sample_monotonic": 1338807.320240346,
+        "counter_sample_epoch": 1795179503.388089,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.2825854163585622
+        },
+        "vus": {
+          "value": 8
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_11": {
+          "avg": 10.87219443350785,
+          "max": 302.163482,
+          "med": 7.423804,
+          "min": 0.827984,
+          "p(90)": 21.016347400000004,
+          "p(95)": 29.319605300000006
+        },
+        "minute_technical_errors_11": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.008280737297071383
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.5284592691451018
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.21083386963021766
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.16527521357548358
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.04129989423509507
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 411643771,
+            "nr_periods": 7273,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338811.763458099,
+          "memory_bytes": 328212480
+        }
+      },
+      "client_interval_rps": 639.7858247358809,
+      "client_wall_interval_rps": 639.78583573229,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 59.17926031571381,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 25.021,
+          "nice": 0.0,
+          "system": 9.195,
+          "idle": 44.428,
+          "iowait": 0.743,
+          "irq": 0.0,
+          "softirq": 1.667,
+          "steal": 18.946
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 758.5854423160199,
+      "host_disk_free_bytes": 264386899968,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179538.02,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179538.021,
+            "93"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179538.027,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179538.0318992,
+        "platform": "Linux",
+        "load_average": [
+          9.04,
+          9.8,
+          9.26
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36080513024,
+          "MemAvailable": 51749928960,
+          "Buffers": 2183168,
+          "Cached": 14423162880,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9934
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2056258,
+          "nice": 2661,
+          "system": 785156,
+          "idle": 1066762665,
+          "iowait": 42928,
+          "irq": 0,
+          "softirq": 52915,
+          "steal": 2139875
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 21.82,
+              "avg60": 24.15,
+              "avg300": 31.83,
+              "total": 1151222716.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 205753.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7178.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.04,
+              "avg60": 1.11,
+              "avg300": 1.08,
+              "total": 172543314.0
+            },
+            "full": {
+              "avg10": 0.19,
+              "avg60": 0.17,
+              "avg300": 0.04,
+              "total": 142634564.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 483893,
+          "rate": 639.0301498262385
+        },
+        "counter_sample_monotonic": 1338842.152158929,
+        "counter_sample_epoch": 1795179538.2200074,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 927,
+          "rate": 1.2236275960922467
+        },
+        "vus": {
+          "value": 9
+        },
+        "vus_max": {
+          "value": 281
+        },
+        "minute_latency_11": {
+          "avg": 10.87219443350785,
+          "max": 302.163482,
+          "med": 7.423804,
+          "min": 0.827984,
+          "p(90)": 21.016347400000004,
+          "p(95)": 29.319605300000006
+        },
+        "minute_technical_errors_11": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 153,
+            "rate": 0.20129950190136986
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 120,
+            "rate": 0.157809909061169
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.03943570330614131
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.007882553696593126
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 383,
+            "rate": 0.5030455791653281
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 432655037,
+            "nr_periods": 7623,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338846.732355738,
+          "memory_bytes": 328572928
+        }
+      },
+      "client_interval_rps": 639.3848201878143,
+      "client_wall_interval_rps": 639.3848221153463,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 60.08558295678552,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 25.166,
+          "nice": 0.0,
+          "system": 9.323,
+          "idle": 44.06,
+          "iowait": 0.803,
+          "irq": 0.0,
+          "softirq": 1.677,
+          "steal": 18.972
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 793.5791501500644,
+      "host_disk_free_bytes": 264372936704,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179573.007,
+            "2"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179573.011,
+            "94"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179573.013,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179573.0161748,
+        "platform": "Linux",
+        "load_average": [
+          9.81,
+          9.88,
+          9.31
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36010287104,
+          "MemAvailable": 51691536384,
+          "Buffers": 2183168,
+          "Cached": 14434660352,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9935
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2063711,
+          "nice": 2661,
+          "system": 787877,
+          "idle": 1066775722,
+          "iowait": 43165,
+          "irq": 0,
+          "softirq": 53397,
+          "steal": 2145315
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 25.33,
+              "avg60": 24.64,
+              "avg300": 31.06,
+              "total": 1160203737.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 209181.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7512.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.53,
+              "avg60": 1.25,
+              "avg300": 1.11,
+              "total": 173211036.0
+            },
+            "full": {
+              "avg10": 0.05,
+              "avg60": 0.11,
+              "avg300": 0.04,
+              "total": 142936720.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 506264,
+          "rate": 639.0453521118961
+        },
+        "counter_sample_monotonic": 1338877.139350715,
+        "counter_sample_epoch": 1795179573.2071998,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 960,
+          "rate": 1.2112784500123999
+        },
+        "vus": {
+          "value": 7
+        },
+        "vus_max": {
+          "value": 305
+        },
+        "minute_latency_12": {
+          "avg": 10.98642186916877,
+          "max": 305.377692,
+          "med": 7.53032,
+          "min": 0.90341,
+          "p(90)": 21.015813400000003,
+          "p(95)": 29.27965660000001
+        },
+        "minute_technical_errors_12": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:category}": {
+            "count": 160,
+            "rate": 0.2014179697342604
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 126,
+            "rate": 0.15854925999038
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.03773449295316194
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.007541329775311033
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 403,
+            "rate": 0.5063912480789734
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 453333285,
+            "nr_periods": 7972,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338881.665012347,
+          "memory_bytes": 328425472
+        }
+      },
+      "client_interval_rps": 639.4054183255265,
+      "client_wall_interval_rps": 639.4054072453077,
+      "client_wall_clock_gap_seconds": 6.062909960746765e-07,
+      "generator_interval_cpu_percent": 59.19460472605403,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 25.359,
+          "nice": 0.0,
+          "system": 9.258,
+          "idle": 44.427,
+          "iowait": 0.806,
+          "irq": 0.0,
+          "softirq": 1.64,
+          "steal": 18.51
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 828.5233247620054,
+      "host_disk_free_bytes": 264340512768,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179607.952,
+            "0"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179607.957,
+            "95"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179607.958,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179607.9596267,
+        "platform": "Linux",
+        "load_average": [
+          11.14,
+          10.22,
+          9.44
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36083585024,
+          "MemAvailable": 51793694720,
+          "Buffers": 2183168,
+          "Cached": 14462734336,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9935
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2071365,
+          "nice": 2661,
+          "system": 790697,
+          "idle": 1066788320,
+          "iowait": 43393,
+          "irq": 0,
+          "softirq": 53885,
+          "steal": 2150883
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 25.89,
+              "avg60": 25.26,
+              "avg300": 30.52,
+              "total": 1169434542.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 210355.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7512.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.24,
+              "avg60": 1.26,
+              "avg300": 1.13,
+              "total": 173861409.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.06,
+              "avg300": 0.03,
+              "total": 143225567.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 528679,
+          "rate": 639.102143333448
+        },
+        "counter_sample_monotonic": 1338912.134904961,
+        "counter_sample_epoch": 1795179608.2027538,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 963,
+          "rate": 1.1637390104011753
+        },
+        "vus": {
+          "value": 11
+        },
+        "vus_max": {
+          "value": 308
+        },
+        "minute_latency_12": {
+          "avg": 10.98642186916877,
+          "max": 305.377692,
+          "med": 7.53032,
+          "min": 0.90341,
+          "p(90)": 21.015813400000003,
+          "p(95)": 29.27965660000001
+        },
+        "minute_technical_errors_12": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:search}": {
+            "count": 129,
+            "rate": 0.15556369182962324
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.036165218508285295
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.007227120512596345
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 403,
+            "rate": 0.48533193175875733
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 160,
+            "rate": 0.19246386253469078
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 474629900,
+            "nr_periods": 8323,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338916.759498795,
+          "memory_bytes": 386109440
+        }
+      },
+      "client_interval_rps": 640.5099299879402,
+      "client_wall_interval_rps": 640.5099350334474,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 60.68364907281411,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 26.073,
+          "nice": 0.0,
+          "system": 9.606,
+          "idle": 42.915,
+          "iowait": 0.777,
+          "irq": 0.0,
+          "softirq": 1.662,
+          "steal": 18.967
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 863.5822270370554,
+      "host_disk_free_bytes": 264314880000,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179643.016,
+            "8"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179643.03,
+            "96"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179643.037,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179643.0391033,
+        "platform": "Linux",
+        "load_average": [
+          11.04,
+          10.29,
+          9.49
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 36183793664,
+          "MemAvailable": 51878027264,
+          "Buffers": 2183168,
+          "Cached": 14446505984,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9935
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2078879,
+          "nice": 2661,
+          "system": 793439,
+          "idle": 1066801384,
+          "iowait": 43642,
+          "irq": 0,
+          "softirq": 54378,
+          "steal": 2156386
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 23.0,
+              "avg60": 24.54,
+              "avg300": 29.73,
+              "total": 1178023418.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 216451.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7627.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.3,
+              "avg60": 1.29,
+              "avg300": 1.15,
+              "total": 174517672.0
+            },
+            "full": {
+              "avg10": 0.16,
+              "avg60": 0.12,
+              "avg300": 0.05,
+              "total": 143551777.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 551152,
+          "rate": 639.1335003144619
+        },
+        "counter_sample_monotonic": 1338947.261243929,
+        "counter_sample_epoch": 1795179643.3290977,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 963,
+          "rate": 1.1161810149173554
+        },
+        "vus": {
+          "value": 7
+        },
+        "vus_max": {
+          "value": 308
+        },
+        "minute_latency_13": {
+          "avg": 12.782082590556183,
+          "max": 634.139037,
+          "med": 7.7563615,
+          "min": 0.767778,
+          "p(90)": 21.6960438,
+          "p(95)": 30.80229404999998
+        },
+        "minute_technical_errors_13": {
+          "rate": 0
+        },
+        "scenario_metrics": {
+          "dropped_iterations{scenario:history}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:category}": {
+            "count": 160,
+            "rate": 0.1849408209269834
+          },
+          "dropped_iterations{scenario:stockUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:search}": {
+            "count": 129,
+            "rate": 0.14904262564027376
+          },
+          "dropped_iterations{scenario:webhook}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartRead}": {
+            "count": 30,
+            "rate": 0.03464087424705639
+          },
+          "dropped_iterations{scenario:catalogUpdate}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:imageUpload}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:cartWrite}": {
+            "count": 6,
+            "rate": 0.006924278768899134
+          },
+          "dropped_iterations{scenario:card}": {
+            "count": 403,
+            "rate": 0.4650015878446778
+          },
+          "dropped_iterations{scenario:payment}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:detail}": {
+            "count": 0,
+            "rate": 0
+          },
+          "dropped_iterations{scenario:checkout}": {
+            "count": 0,
+            "rate": 0
+          }
+        },
+        "generator": {
+          "cpu": {
+            "usage_usec": 495915531,
+            "nr_periods": 8678,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338952.270819725,
+          "memory_bytes": 390971392
+        }
+      },
+      "client_interval_rps": 639.7763234189478,
+      "client_wall_interval_rps": 639.7762323927828,
+      "client_wall_clock_gap_seconds": 4.997709766030312e-06,
+      "generator_interval_cpu_percent": 59.94040898105053,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 25.415,
+          "nice": 0.0,
+          "system": 9.274,
+          "idle": 44.187,
+          "iowait": 0.842,
+          "irq": 0.0,
+          "softirq": 1.668,
+          "steal": 18.613
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    },
+    {
+      "elapsed": 899.0653824571054,
+      "host_disk_free_bytes": 264311832576,
+      "alerts": [],
+      "targets_down": [],
+      "outbox": [
+        {
+          "metric": {},
+          "value": [
+            1795179678.497,
+            "11"
+          ]
+        }
+      ],
+      "visibility": [
+        {
+          "metric": {},
+          "value": [
+            1795179678.5,
+            "97"
+          ]
+        }
+      ],
+      "invariants": [
+        {
+          "metric": {},
+          "value": [
+            1795179678.501,
+            "0"
+          ]
+        }
+      ],
+      "host": {
+        "epoch": 1795179678.5018437,
+        "platform": "Linux",
+        "load_average": [
+          10.07,
+          10.14,
+          9.48
+        ],
+        "memory_bytes": {
+          "MemTotal": 58976403456,
+          "MemFree": 35962384384,
+          "MemAvailable": 51672227840,
+          "Buffers": 2183168,
+          "Cached": 14461669376,
+          "SwapTotal": 0,
+          "SwapFree": 0,
+          "SwapUsed": 0
+        },
+        "vmstat": {
+          "pswpin": 0,
+          "pswpout": 0,
+          "pgmajfault": 9935
+        },
+        "swap_pages": {
+          "in": 0,
+          "out": 0
+        },
+        "cpu_jiffies": {
+          "user": 2086295,
+          "nice": 2661,
+          "system": 796159,
+          "idle": 1066814795,
+          "iowait": 43861,
+          "irq": 0,
+          "softirq": 54884,
+          "steal": 2161963
+        },
+        "pressure": {
+          "cpu": {
+            "some": {
+              "avg10": 22.14,
+              "avg60": 24.05,
+              "avg300": 29.07,
+              "total": 1186587195.0
+            }
+          },
+          "memory": {
+            "some": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 216451.0
+            },
+            "full": {
+              "avg10": 0.0,
+              "avg60": 0.0,
+              "avg300": 0.0,
+              "total": 7627.0
+            }
+          },
+          "io": {
+            "some": {
+              "avg10": 1.19,
+              "avg60": 1.22,
+              "avg300": 1.14,
+              "total": 175120156.0
+            },
+            "full": {
+              "avg10": 0.1,
+              "avg60": 0.1,
+              "avg300": 0.05,
+              "total": 143839566.0
+            }
+          }
+        }
+      },
+      "client": {
+        "operation_requests": {
+          "count": 573814,
+          "rate": 639.1977892334277
+        },
+        "counter_sample_monotonic": 1338982.625429086,
+        "counter_sample_epoch": 1795179678.6932776,
+        "technical_errors": {
+          "rate": 0
+        },
+        "dropped_iterations": {
+          "count": 963,
+          "rate": 1.072364978150883
+        },
+        "vus": {
+          "value": 5
+        },
+        "vus_max": {
+          "value": 308
+        },
+        "minute_latency_13": {
+          "avg": 12.782082590556183,
+          "max": 634.139037,
+          "med": 7.7563615,
+          "min": 0.767778,
+          "p(90)": 21.6960438,
+          "p(95)": 30.80229404999998
+        },
+        "minute_technical_errors_13": {
+          "rate": 0
+        },
+        "scenario_metrics_error": "Command '['docker', 'exec', 'a19e834bbf30', 'wget', '-qO-', 'http://127.0.0.1:6565/v1/metrics/dropped_iterations%7Bscenario%3Ahistory%7D']' returned non-zero exit status 1.",
+        "generator": {
+          "cpu": {
+            "usage_usec": 516014563,
+            "nr_periods": 9010,
+            "nr_throttled": 3,
+            "throttled_usec": 157434
+          },
+          "cpu_sample_monotonic": 1338985.499247301,
+          "memory_bytes": 391131136
+        }
+      },
+      "client_interval_rps": 640.8178189145924,
+      "client_wall_interval_rps": 640.8179150870521,
+      "client_wall_clock_gap_seconds": 0,
+      "generator_interval_cpu_percent": 60.48746048572211,
+      "client_load_shortfall": false,
+      "host_interval": {
+        "cpu_percent": {
+          "user": 24.845,
+          "nice": 0.0,
+          "system": 9.113,
+          "idle": 44.929,
+          "iowait": 0.734,
+          "irq": 0.0,
+          "softirq": 1.695,
+          "steal": 18.684
+        },
+        "swap_pages_delta": {
+          "in": 0,
+          "out": 0
+        }
+      }
+    }
+  ],
+  "visibility_observations": [
+    {
+      "metric": {
+        "success": "false"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "success": "true"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    }
+  ],
+  "visibility_histogram": [
+    {
+      "metric": {
+        "le": "0.001"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.001048576"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.001398101"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.001747626"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.002097151"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.002446676"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.002796201"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.003145726"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.003495251"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.003844776"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.004194304"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.005592405"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.006990506"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.008388607"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.009786708"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.011184809"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.01258291"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.013981011"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.015379112"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.016777216"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.022369621"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.027962026"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.033554431"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.039146836"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.044739241"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.050331646"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.055924051"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.061516456"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.067108864"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.089478485"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.111848106"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.134217727"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.156587348"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.178956969"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.20132659"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.223696211"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.246065832"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.268435456"
+      },
+      "value": [
+        1795179679.423,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.357913941"
+      },
+      "value": [
+        1795179679.423,
+        "1.0112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.447392426"
+      },
+      "value": [
+        1795179679.423,
+        "1.0112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.536870911"
+      },
+      "value": [
+        1795179679.423,
+        "1.0112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.626349396"
+      },
+      "value": [
+        1795179679.423,
+        "10.112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.715827881"
+      },
+      "value": [
+        1795179679.423,
+        "10.112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.805306366"
+      },
+      "value": [
+        1795179679.423,
+        "10.112416361889673"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.894784851"
+      },
+      "value": [
+        1795179679.423,
+        "15.168624542834511"
+      ]
+    },
+    {
+      "metric": {
+        "le": "0.984263336"
+      },
+      "value": [
+        1795179679.423,
+        "15.168624542834511"
+      ]
+    },
+    {
+      "metric": {
+        "le": "1.0"
+      },
+      "value": [
+        1795179679.423,
+        "15.168624542834511"
+      ]
+    },
+    {
+      "metric": {
+        "le": "1.073741824"
+      },
+      "value": [
+        1795179679.423,
+        "16.179866179023477"
+      ]
+    },
+    {
+      "metric": {
+        "le": "1.431655765"
+      },
+      "value": [
+        1795179679.423,
+        "20.224832723779347"
+      ]
+    },
+    {
+      "metric": {
+        "le": "1.789569706"
+      },
+      "value": [
+        1795179679.423,
+        "25.281040904724183"
+      ]
+    },
+    {
+      "metric": {
+        "le": "2.0"
+      },
+      "value": [
+        1795179679.423,
+        "27.30352417710212"
+      ]
+    },
+    {
+      "metric": {
+        "le": "2.147483647"
+      },
+      "value": [
+        1795179679.423,
+        "27.30352417710212"
+      ]
+    },
+    {
+      "metric": {
+        "le": "2.505397588"
+      },
+      "value": [
+        1795179679.423,
+        "28.314765813291086"
+      ]
+    },
+    {
+      "metric": {
+        "le": "2.863311529"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "3.22122547"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "3.579139411"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "3.937053352"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "4.294967296"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "5.0"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "5.726623061"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "7.158278826"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "8.589934591"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "10.0"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "10.021590356"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "11.453246121"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "12.884901886"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "14.316557651"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "15.748213416"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "17.179869184"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "22.906492245"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "28.633115306"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "30.0"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    },
+    {
+      "metric": {
+        "le": "+Inf"
+      },
+      "value": [
+        1795179679.423,
+        "29.326007449480052"
+      ]
+    }
+  ],
+  "all_17_targets_healthy_at_end": true,
+  "client_samples": 26,
+  "client_sample_errors": 0,
+  "max_client_wall_clock_gap_seconds": 4.997709766030312e-06,
+  "host_summary": {
+    "samples": 27,
+    "errors": 0,
+    "platforms": [
+      "Linux"
+    ],
+    "max_load_1": 13.15,
+    "min_memory_available_bytes": 51659177984,
+    "max_swap_used_bytes": 0,
+    "max_cpu_steal_percent": 19.669,
+    "max_cpu_iowait_percent": 0.842,
+    "swapin_pages_total": 0,
+    "swapout_pages_total": 0
+  }
+}
